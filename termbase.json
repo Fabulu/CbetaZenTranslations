@@ -1953,9 +1953,9 @@
   },
   {
     "SourceTerm": "一塵入正受，諸塵三昧起",
-    "PreferredTarget": "One speck enters right reception; complete command arises in all specks",
+    "PreferredTarget": "One speck enters meditative absorption, and samādhi arises in all specks.",
     "AlternateTargets": [
-      "A single speck enters right reception, and complete command rises through all specks"
+      "When a single mote enters absorption, samādhi arises in every mote."
     ],
     "SearchAliases": [
       "one speck right reception all specks complete command"
@@ -6384,7 +6384,7 @@
   },
   {
     "SourceTerm": "三千里外，逢人不得錯舉",
-    "PreferredTarget": "Three thousand miles away, do not misstate it when you meet someone",
+    "PreferredTarget": "Three thousand li away, do not misstate it when you meet someone.",
     "AlternateTargets": [
       "Far from here, take care not to repeat the matter wrongly to anyone you meet"
     ],
@@ -12860,7 +12860,7 @@
   },
   {
     "SourceTerm": "且莫錯認定盤星",
-    "PreferredTarget": "Do not mistake the balance scale marker.",
+    "PreferredTarget": "Take care not to mistake the fixed mark on the steelyard.",
     "AlternateTargets": [],
     "SearchAliases": [
       "a warning against taking a scale reference mark for the whole measure"
@@ -21172,9 +21172,9 @@
   },
   {
     "SourceTerm": "佛法無人說，雖慧莫能了",
-    "PreferredTarget": "Without someone to speak the Buddha?s teaching, even the wise cannot understand it.",
+    "PreferredTarget": "Without someone to explain the Buddha’s teaching, even the wise cannot understand it.",
     "AlternateTargets": [
-      "If no one explains the Buddha?s teaching, wisdom alone cannot grasp it."
+      "If no one explains the Buddha’s teaching, wisdom alone cannot grasp it."
     ],
     "SearchAliases": [
       "Buddha teaching without speaker wisdom cannot understand",
@@ -26618,7 +26618,7 @@
   },
   {
     "SourceTerm": "入石三分",
-    "PreferredTarget": "three-tenths deep into the stone",
+    "PreferredTarget": "three fen deep into the stone",
     "AlternateTargets": [
       "three fen into the stone"
     ],
@@ -28015,7 +28015,7 @@
   },
   {
     "SourceTerm": "典座明日不得普請",
-    "PreferredTarget": "Kitchen steward, there will be no communal work tomorrow.",
+    "PreferredTarget": "Kitchen steward, you may not join the communal work tomorrow.",
     "AlternateTargets": [],
     "SearchAliases": [
       "the cook in charge should not call the assembly to work the next day"
@@ -29091,7 +29091,7 @@
   },
   {
     "SourceTerm": "刁刀相似、魚魯參差",
-    "PreferredTarget": "confusing near-looking forms",
+    "PreferredTarget": "The characters diao and dao look alike, and yu and lu are easily confused.",
     "AlternateTargets": [
       "mistaking similar graphs or forms"
     ],
@@ -29964,7 +29964,7 @@
   },
   {
     "SourceTerm": "前三三、後三三",
-    "PreferredTarget": "three before, three after",
+    "PreferredTarget": "Three threes before, three threes behind.",
     "AlternateTargets": [],
     "SearchAliases": [
       "three before, three after"
@@ -30862,9 +30862,9 @@
   },
   {
     "SourceTerm": "動則埋身千丈，不動則當處生苗",
-    "PreferredTarget": "Move, and you bury yourself a thousand fathoms; stay still, and sprouts rise where you stand",
+    "PreferredTarget": "Move and you bury yourself a thousand zhang deep. Stay still and sprouts grow where you stand.",
     "AlternateTargets": [
-      "In motion you sink a thousand fathoms; in stillness shoots grow right where you are"
+      "Move and sink a thousand zhang. Stay still and shoots grow right there."
     ],
     "SearchAliases": [
       "move buried a thousand fathoms stay still sprouts grow",
@@ -32366,7 +32366,7 @@
   },
   {
     "SourceTerm": "千里持來呈舊面",
-    "PreferredTarget": "carried a thousand miles to present the old face",
+    "PreferredTarget": "carried a thousand li to present the old face",
     "AlternateTargets": [],
     "SearchAliases": [
       "carried a thousand miles to present the old face"
@@ -33876,7 +33876,7 @@
   },
   {
     "SourceTerm": "叉手而立",
-    "PreferredTarget": "standing with arms crossed in salute",
+    "PreferredTarget": "stand with hands clasped in salute",
     "AlternateTargets": [],
     "SearchAliases": [
       "crossed-arm stand",
@@ -37724,7 +37724,7 @@
   },
   {
     "SourceTerm": "問東答西",
-    "PreferredTarget": "asked about the east, answer about the west",
+    "PreferredTarget": "Ask about the east and get an answer about the west.",
     "AlternateTargets": [],
     "SearchAliases": [
       "asked about the east, answer about the west"
@@ -49398,7 +49398,7 @@
   },
   {
     "SourceTerm": "如何是藥山大人相",
-    "PreferredTarget": "What is Yaoshans great-person appearance?",
+    "PreferredTarget": "What are the marks of the great person Yaoshan?",
     "AlternateTargets": [],
     "SearchAliases": [
       "Weishan question to Yunyan about Yaoshan"
@@ -52685,7 +52685,7 @@
   },
   {
     "SourceTerm": "定盤星",
-    "PreferredTarget": "the fixed pointer on a balance",
+    "PreferredTarget": "the fixed mark on a steelyard",
     "AlternateTargets": [],
     "SearchAliases": [
       "balance pointer"
@@ -56157,9 +56157,9 @@
   },
   {
     "SourceTerm": "差之毫釐，失之千里",
-    "PreferredTarget": "Miss by a hair; go astray by a thousand miles.",
+    "PreferredTarget": "Miss by a hair and go astray by a thousand li.",
     "AlternateTargets": [
-      "A hairbreadth error becomes a thousand-mile loss."
+      "A hairbreadth error puts you a thousand li off course."
     ],
     "SearchAliases": [
       "miss by a hair",
@@ -56172,7 +56172,7 @@
   },
   {
     "SourceTerm": "差之毫釐失千里",
-    "PreferredTarget": "A hairsbreadth error means missing by a thousand miles",
+    "PreferredTarget": "Miss by a hair’s breadth and go astray by a thousand li.",
     "AlternateTargets": [],
     "SearchAliases": [
       "warning that a tiny deviation leads far astray"
@@ -56858,7 +56858,7 @@
   },
   {
     "SourceTerm": "師拽拄杖便下座",
-    "PreferredTarget": "The teacher dragged his staff and left the hall.",
+    "PreferredTarget": "The teacher dragged his staff and immediately descended from the teaching seat.",
     "AlternateTargets": [],
     "SearchAliases": [
       "Yunmen leaves the hall with his staff"
@@ -72137,7 +72137,7 @@
   },
   {
     "SourceTerm": "既是寡人經，因甚卻在卿手裏",
-    "PreferredTarget": "If it is my king's sutra, why is it in your hands?",
+    "PreferredTarget": "Since it is my sutra, why is it in your hands?",
     "AlternateTargets": [],
     "SearchAliases": [
       "If it is my king's sutra, why is it in your hands?"
@@ -72950,10 +72950,8 @@
   },
   {
     "SourceTerm": "明月清風共一家",
-    "PreferredTarget": "moon and pure breeze share one household",
-    "AlternateTargets": [
-      "mountains, waters, moon, and breeze are one household"
-    ],
+    "PreferredTarget": "The bright moon and clear breeze share one household.",
+    "AlternateTargets": [],
     "SearchAliases": [
       "mountains, waters, moon, and breeze are one household"
     ],
@@ -87522,7 +87520,7 @@
   },
   {
     "SourceTerm": "海印三昧",
-    "PreferredTarget": "the ocean-seal complete command",
+    "PreferredTarget": "the ocean-seal samadhi",
     "AlternateTargets": [],
     "SearchAliases": [
       "the ocean-seal complete command",
@@ -87530,7 +87528,7 @@
       "ocean-seal complete command"
     ],
     "Status": "preferred",
-    "Note": "The ocean-seal complete command is an all-at-once seal or display in which differences appear without obstructing one another. The records define, invoke, and question its power rather than leaving it as an untranslated title.",
+    "Note": "The ocean-seal samadhi is an all-at-once seal or display in which differences appear without obstructing one another. The records define, invoke, and question its power rather than leaving it as an untranslated title.",
     "CreatedBy": "Codex Lane B explicit authoring",
     "WrittenUtc": "2026-07-17T11:37:58.846891+00:00"
   },
@@ -87883,7 +87881,7 @@
   },
   {
     "SourceTerm": "淨極光通達，寂照含虗空",
-    "PreferredTarget": "At perfect stillness, light shines through; silent illumination contains empty space.",
+    "PreferredTarget": "At the height of purity, light shines through. Silent illumination encompasses empty space.",
     "AlternateTargets": [],
     "SearchAliases": [
       "stillness light and empty space"
@@ -91611,7 +91609,7 @@
   },
   {
     "SourceTerm": "無量劫來生死本、癡人喚作本來人",
-    "PreferredTarget": "the long-standing birth-and-death root mistaken for the original person",
+    "PreferredTarget": "The root of birth and death through countless ages: fools call it the original person.",
     "AlternateTargets": [
       "for countless ages, the basis of birth and death; the deluded call it the original person"
     ],
@@ -92745,7 +92743,7 @@
   },
   {
     "SourceTerm": "父母未生前",
-    "PreferredTarget": "before your parents gave birth to you",
+    "PreferredTarget": "before your parents were born",
     "AlternateTargets": [
       "before you were born",
       "prior to your birth"
@@ -93214,7 +93212,7 @@
   },
   {
     "SourceTerm": "牧童遙指杏花村",
-    "PreferredTarget": "A herdboy points from afar toward Apricot Blossom Village.",
+    "PreferredTarget": "A herdboy points toward distant Apricot Blossom Village.",
     "AlternateTargets": [],
     "SearchAliases": [
       "a distant gesture indicating a village by apricot blossoms"
@@ -95464,7 +95462,7 @@
   },
   {
     "SourceTerm": "生死中無佛，即無生死",
-    "PreferredTarget": "With no Buddha in birth and death, there is no birth and death",
+    "PreferredTarget": "If there is no Buddha within birth and death, there is no birth and death.",
     "AlternateTargets": [],
     "SearchAliases": [
       "with no buddha in birth and death, there is no birth and death"
@@ -96430,7 +96428,7 @@
   },
   {
     "SourceTerm": "當時若為我說破",
-    "PreferredTarget": "If you had explained it to me then, how could today have happened?",
+    "PreferredTarget": "Had you spelled it out for me then...",
     "AlternateTargets": [],
     "SearchAliases": [
       "if you had told me then"
@@ -100105,13 +100103,13 @@
   },
   {
     "SourceTerm": "真照無邊說似他",
-    "PreferredTarget": "True illumination is boundless; it is spoken of as if it were another.",
+    "PreferredTarget": "True illumination knows no bounds. Tell them that.",
     "AlternateTargets": [],
     "SearchAliases": [
       "boundless illumination described as other"
     ],
     "Status": "preferred",
-    "Note": "True illumination and as if another preserve the line two linked images.",
+    "Note": "The verse pairs boundless illumination with telling someone about it.",
     "CreatedBy": "Fresh provisional author t_1dcd6113600a",
     "WrittenUtc": "2026-11-08T21:28:23.763528+00:00"
   },
@@ -103839,7 +103837,7 @@
   },
   {
     "SourceTerm": "萬里不掛片雲時如何",
-    "PreferredTarget": "What is it like when not a single cloud hangs across ten thousand miles?",
+    "PreferredTarget": "What is it like when not a single cloud hangs across ten thousand li?",
     "AlternateTargets": [],
     "SearchAliases": [
       "not one cloud across ten thousand miles"
@@ -103851,7 +103849,7 @@
   },
   {
     "SourceTerm": "萬里天邊飛一鶚",
-    "PreferredTarget": "An osprey flies at the far edge of a ten thousand mile sky.",
+    "PreferredTarget": "A solitary osprey flies at the far edge of a sky ten thousand li wide.",
     "AlternateTargets": [],
     "SearchAliases": [
       "one osprey soaring across the distant sky"
@@ -123587,7 +123585,7 @@
   },
   {
     "SourceTerm": "路逢達道人、第一莫向道",
-    "PreferredTarget": "when meeting one who has reached the Way, above all do not speak toward him",
+    "PreferredTarget": "When you meet someone who has attained the Way, above all do not speak to them.",
     "AlternateTargets": [],
     "SearchAliases": [
       "meet one who has reached the Way",
@@ -123601,7 +123599,7 @@
   },
   {
     "SourceTerm": "路遙知馬力，日久見人心",
-    "PreferredTarget": "A long road shows a horse strength; long days reveal a person heart",
+    "PreferredTarget": "A long road shows a horse’s strength. Time reveals a person’s heart.",
     "AlternateTargets": [
       "Distance tests a horse, and time reveals a human heart"
     ],
@@ -131190,7 +131188,7 @@
   },
   {
     "SourceTerm": "鐵輪天子寰中敕",
-    "PreferredTarget": "The iron-wheel kings decree throughout the realm.",
+    "PreferredTarget": "The iron-wheel sovereign's decree within the realm.",
     "AlternateTargets": [],
     "SearchAliases": [
       "royal decree image for forceful teaching action"
@@ -133986,7 +133984,7 @@
   },
   {
     "SourceTerm": "離鉤三寸，子何不道",
-    "PreferredTarget": "Three inches from the hook, why do you not speak?",
+    "PreferredTarget": "Three cun from the hook, why do you not speak?",
     "AlternateTargets": [],
     "SearchAliases": [
       "three inches from the hook, why do you not speak?"
@@ -137440,10 +137438,8 @@
   },
   {
     "SourceTerm": "風不鳴條，雨不破塊",
-    "PreferredTarget": "The wind does not shake the branches; the rain does not break the clods.",
-    "AlternateTargets": [
-      "The wind does not shake the branches, the rain does not break the clods."
-    ],
+    "PreferredTarget": "The wind does not make the branches rustle, and the rain does not break the clods.",
+    "AlternateTargets": [],
     "SearchAliases": [
       "the wind does not shake the branches"
     ],
@@ -139471,7 +139467,7 @@
   },
   {
     "SourceTerm": "體用何妨分不分",
-    "PreferredTarget": "Why insist on dividing or not dividing substance and function?",
+    "PreferredTarget": "What does it matter whether substance and function are distinguished?",
     "AlternateTargets": [],
     "SearchAliases": [
       "substance and function need no fixed split"
