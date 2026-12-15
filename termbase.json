@@ -7635,7 +7635,7 @@
   },
   {
     "SourceTerm": "三通鼓罷，簇簇上來",
-    "PreferredTarget": "After three drum rolls, the assembly gathers in a crowd",
+    "PreferredTarget": "Three rounds of drumming end, and they come up in clusters.",
     "AlternateTargets": [],
     "SearchAliases": [
       "after three drum rolls, the assembly gathers in a crowd"
@@ -7995,7 +7995,7 @@
   },
   {
     "SourceTerm": "上大人、丘乙己",
-    "PreferredTarget": "the paired primer line ‘High lord, Qiu and Yi’",
+    "PreferredTarget": "Shang da ren, Qiu yi ji, an opening from a character primer",
     "AlternateTargets": [],
     "SearchAliases": [
       "the paired primer line ‘High lord, Qiu and Yi’"
@@ -14963,8 +14963,10 @@
   },
   {
     "SourceTerm": "也不得壓良為賤",
-    "PreferredTarget": "Do not demean the worthy as base.",
-    "AlternateTargets": [],
+    "PreferredTarget": "You mustn’t treat a free person as a slave, either.",
+    "AlternateTargets": [
+      "Don’t degrade someone who deserves better."
+    ],
     "SearchAliases": [
       "a protest against treating something good or worthy as lowly"
     ],
@@ -15680,7 +15682,7 @@
   },
   {
     "SourceTerm": "二六時中",
-    "PreferredTarget": "through all twelve periods",
+    "PreferredTarget": "throughout all twelve double-hours",
     "AlternateTargets": [
       "at all hours",
       "around the clock"
@@ -24668,7 +24670,7 @@
   },
   {
     "SourceTerm": "偈頌",
-    "PreferredTarget": "verse and eulogy",
+    "PreferredTarget": "Buddhist verses",
     "AlternateTargets": [
       "metrical verses",
       "gāthā-style compositions"
@@ -25769,7 +25771,7 @@
   },
   {
     "SourceTerm": "先以定動、後以智拔",
-    "PreferredTarget": "first still the movement through concentration, then pull free through wisdom",
+    "PreferredTarget": "First set it in motion through concentration, then pull it free through wisdom.",
     "AlternateTargets": [],
     "SearchAliases": [
       "first still the movement through concentration, then pull free through wisdom"
@@ -25847,9 +25849,9 @@
   },
   {
     "SourceTerm": "先照後用",
-    "PreferredTarget": "shine first, work after",
+    "PreferredTarget": "illuminate first, then act",
     "AlternateTargets": [
-      "shining first and working later"
+      "illumination first, action afterward"
     ],
     "SearchAliases": [
       "illuminate first, deploy after",
@@ -30252,7 +30254,7 @@
   },
   {
     "SourceTerm": "剛被時人喚作郎",
-    "PreferredTarget": "people then merely call you one of the sons",
+    "PreferredTarget": "All you get is for people of the day to call you a young master.",
     "AlternateTargets": [],
     "SearchAliases": [
       "people then merely call you one of the sons"
@@ -31345,9 +31347,9 @@
   },
   {
     "SourceTerm": "十二時",
-    "PreferredTarget": "through all twelve hours",
+    "PreferredTarget": "the twelve double-hours of the day and night",
     "AlternateTargets": [
-      "all day and night"
+      "throughout the day and night"
     ],
     "SearchAliases": [
       "twelve hours",
@@ -36089,7 +36091,7 @@
   },
   {
     "SourceTerm": "向萬里無寸草處去",
-    "PreferredTarget": "Go to where not a blade of grass grows for ten thousand miles",
+    "PreferredTarget": "Go where not a blade of grass grows for ten thousand li.",
     "AlternateTargets": [],
     "SearchAliases": [
       "go to where not a blade of grass grows for ten thousand miles"
@@ -37170,7 +37172,7 @@
   },
   {
     "SourceTerm": "咬人屎橛、不是好狗",
-    "PreferredTarget": "a dog that bites a human dung-stick is no good dog",
+    "PreferredTarget": "A dog that bites a lump of human dung is no good dog.",
     "AlternateTargets": [],
     "SearchAliases": [
       "bad dog biting a dung stick",
@@ -38314,10 +38316,9 @@
   },
   {
     "SourceTerm": "喚作竹篦",
-    "PreferredTarget": "to call it a bamboo spatula",
+    "PreferredTarget": "to call it a bamboo switch",
     "AlternateTargets": [
-      "name it a bamboo slat",
-      "refer to it as the bamboo spatula"
+      "to name it a bamboo switch"
     ],
     "SearchAliases": [
       "to call it a bamboo spatula",
@@ -38544,7 +38545,7 @@
   },
   {
     "SourceTerm": "喝散大衆",
-    "PreferredTarget": "shout the assembly apart",
+    "PreferredTarget": "disperse the assembly with a shout",
     "AlternateTargets": [],
     "SearchAliases": [
       "shout the assembly apart"
@@ -41693,11 +41694,9 @@
   },
   {
     "SourceTerm": "壓良為賤",
-    "PreferredTarget": "to degrade a free or worthy person as base",
+    "PreferredTarget": "to reduce a free person to servitude",
     "AlternateTargets": [
-      "degrade the worthy as base",
-      "treat a free person as a slave",
-      "treat the worthy as base"
+      "to treat a free person as a slave"
     ],
     "SearchAliases": [
       "to degrade a free person into servitude",
@@ -52754,7 +52753,7 @@
   },
   {
     "SourceTerm": "客來須看，賊來須打",
-    "PreferredTarget": "when a guest comes, inspect and when a thief comes, strike",
+    "PreferredTarget": "When a guest comes, attend to them. When a thief comes, strike.",
     "AlternateTargets": [],
     "SearchAliases": [
       "when a guest comes, inspect and when a thief comes, strike"
@@ -53136,10 +53135,8 @@
   },
   {
     "SourceTerm": "家貧難辨素食。事忙不及草書",
-    "PreferredTarget": "a poor household cannot arrange plain fare while pressing business leaves no time for fair copy",
-    "AlternateTargets": [
-      "poverty cannot furnish a simple meal, and urgency allows no neat handwriting"
-    ],
+    "PreferredTarget": "The household is too poor to serve a plain meal, and business leaves no time even for a rough note.",
+    "AlternateTargets": [],
     "SearchAliases": [
       "poor house plain meal",
       "no time for fair copy",
@@ -54698,7 +54695,7 @@
   },
   {
     "SourceTerm": "小出大遇",
-    "PreferredTarget": "went out small and met great",
+    "PreferredTarget": "went out for little and met with something great",
     "AlternateTargets": [
       "set out on a small errand and met with a great gain"
     ],
@@ -55980,7 +55977,7 @@
   },
   {
     "SourceTerm": "巣知風、穴知雨",
-    "PreferredTarget": "weather-wise nest and burrow",
+    "PreferredTarget": "A nest knows the wind, and a burrow knows the rain.",
     "AlternateTargets": [
       "a nest knows wind; a burrow knows rain"
     ],
@@ -60624,7 +60621,7 @@
   },
   {
     "SourceTerm": "心如工伎兒，意如和伎者",
-    "PreferredTarget": "Mind is like a troupe of performers; intention is like the one who directs the troupe.",
+    "PreferredTarget": "Mind is like a performer, and intention is like an accompanist.",
     "AlternateTargets": [],
     "SearchAliases": [
       "mind as performers and intention as director"
@@ -61178,7 +61175,7 @@
   },
   {
     "SourceTerm": "快便難逢",
-    "PreferredTarget": "a quick opportunity is hard to meet",
+    "PreferredTarget": "a favorable opportunity is hard to come by",
     "AlternateTargets": [
       "a ready chance is hard to find"
     ],
@@ -64166,7 +64163,7 @@
   },
   {
     "SourceTerm": "我為法王，於法自在",
-    "PreferredTarget": "I am king of the teaching; amid its forms I act freely",
+    "PreferredTarget": "I am king of the Dharma, and I wield the Dharma freely.",
     "AlternateTargets": [
       "As ruler of the teaching, I am free in how it is used"
     ],
@@ -70926,7 +70923,7 @@
   },
   {
     "SourceTerm": "教汝求生不得，求死不得",
-    "PreferredTarget": "Make it impossible for you to seek life or seek death.",
+    "PreferredTarget": "I will leave you unable to find either life or death, however you seek them.",
     "AlternateTargets": [],
     "SearchAliases": [
       "Make it impossible for you to seek life or seek death."
@@ -82401,7 +82398,7 @@
   },
   {
     "SourceTerm": "此想不真，故有輪轉",
-    "PreferredTarget": "These thoughts are not real; therefore there is continued turning",
+    "PreferredTarget": "These thoughts are unreal, so the cycle of rebirth continues.",
     "AlternateTargets": [
       "These thoughts are unreal, and so the cycle continues"
     ],
@@ -91882,7 +91879,7 @@
   },
   {
     "SourceTerm": "照用不同時",
-    "PreferredTarget": "shine and work not at the same time",
+    "PreferredTarget": "illumination and function at different times",
     "AlternateTargets": [
       "the shine and the work coming apart"
     ],
@@ -93817,7 +93814,7 @@
   },
   {
     "SourceTerm": "猩猩與汝相見了",
-    "PreferredTarget": "The gibbons have met you already.",
+    "PreferredTarget": "The ape has already met you.",
     "AlternateTargets": [],
     "SearchAliases": [
       "the gibbons have met you"
@@ -94635,7 +94632,7 @@
   },
   {
     "SourceTerm": "王老師自小養一頭水牯牛",
-    "PreferredTarget": "Old Master Wang has raised a water buffalo since it was young",
+    "PreferredTarget": "Old Master Wang has raised a water buffalo since he himself was young.",
     "AlternateTargets": [],
     "SearchAliases": [
       "old master wang has raised a water buffalo since it was young"
@@ -97883,9 +97880,9 @@
   },
   {
     "SourceTerm": "百尺竿頭如何進步",
-    "PreferredTarget": "how do you advance from the top of a hundred-foot pole?",
+    "PreferredTarget": "How do you advance from atop a hundred-chi pole?",
     "AlternateTargets": [
-      "how can you step forward from atop a hundred-foot pole?"
+      "How can you take a step beyond the top of a hundred-chi pole?"
     ],
     "SearchAliases": [
       "advance from the hundred-foot pole",
@@ -102473,7 +102470,7 @@
   },
   {
     "SourceTerm": "祖意教意，是同是別",
-    "PreferredTarget": "Are the patriarchal intent and the scriptural teaching the same or different?",
+    "PreferredTarget": "Are the patriarchs' intent and the intent of the scriptural teachings the same or different?",
     "AlternateTargets": [],
     "SearchAliases": [
       "Are the patriarchal intent and teaching the same?"
@@ -103825,7 +103822,7 @@
   },
   {
     "SourceTerm": "萬里一條鐵",
-    "PreferredTarget": "ten thousand miles, one bar of iron",
+    "PreferredTarget": "one bar of iron stretching ten thousand li",
     "AlternateTargets": [],
     "SearchAliases": [
       "ten thousand miles, one bar of iron"
@@ -103891,9 +103888,9 @@
   },
   {
     "SourceTerm": "萬里無寸草，出門便是草",
-    "PreferredTarget": "Ten thousand miles without a blade of grass; step outside and it is grass already",
+    "PreferredTarget": "Ten thousand li without a blade of grass. Step outside and there is grass already.",
     "AlternateTargets": [
-      "No grass for ten thousand miles; beyond the door, grass everywhere"
+      "No grass for ten thousand li. Beyond the door, grass everywhere."
     ],
     "SearchAliases": [
       "ten thousand miles without grass step outside and it is grass already"
@@ -105284,10 +105281,9 @@
   },
   {
     "SourceTerm": "竿頭進步",
-    "PreferredTarget": "the pole-top move",
+    "PreferredTarget": "take a step beyond the top of the pole",
     "AlternateTargets": [
-      "the step at the top of the pole",
-      "moving on from the hundred-foot pole-top"
+      "the step beyond the pole top"
     ],
     "SearchAliases": [
       "step beyond the top of the pole",
@@ -110353,9 +110349,9 @@
   },
   {
     "SourceTerm": "臘月火燒山",
-    "PreferredTarget": "at year’s coldest end, fire burns the mountain",
+    "PreferredTarget": "In the twelfth lunar month, fire burns the mountain.",
     "AlternateTargets": [
-      "in the twelfth month, fire burns the mountain"
+      "At year’s end, a mountain burns."
     ],
     "SearchAliases": [
       "winter mountain fire",
@@ -112978,7 +112974,7 @@
   },
   {
     "SourceTerm": "若無一切心，何用一切法",
-    "PreferredTarget": "If there were no afflicted mind, what use would all the teachings be?",
+    "PreferredTarget": "If there were no minds to address, what use would all these teachings be?",
     "AlternateTargets": [
       "With no mind to treat, why use any teaching?"
     ],
@@ -119534,7 +119530,7 @@
   },
   {
     "SourceTerm": "認定盤星",
-    "PreferredTarget": "mistake the balance pointer for what is fixed",
+    "PreferredTarget": "to take the fixed mark on a steelyard as the answer",
     "AlternateTargets": [],
     "SearchAliases": [
       "take the balance pointer as fixed",
@@ -120494,7 +120490,7 @@
   },
   {
     "SourceTerm": "諦觀法王法、法王法如是",
-    "PreferredTarget": "ceremonial proclamation that the Teaching King’s teaching is thus",
+    "PreferredTarget": "Look closely at the Dharma King's teaching. The Dharma King's teaching is thus.",
     "AlternateTargets": [
       "closing proclamation that the teaching is thus"
     ],
@@ -122086,7 +122082,7 @@
   },
   {
     "SourceTerm": "貪他一粒米，失卻半年糧",
-    "PreferredTarget": "Gain one grain of rice, lose half a year’s food",
+    "PreferredTarget": "Covet someone else's grain of rice and lose half a year's provisions.",
     "AlternateTargets": [
       "A grain gained can cost half a year’s provisions"
     ],
@@ -122187,7 +122183,7 @@
   },
   {
     "SourceTerm": "貴圖天下太平",
-    "PreferredTarget": "for the precious aim of peace under heaven",
+    "PreferredTarget": "all for the sake of peace under heaven",
     "AlternateTargets": [],
     "SearchAliases": [
       "for peace throughout the realm"
@@ -129600,7 +129596,7 @@
   },
   {
     "SourceTerm": "金屑雖貴、落眼成翳",
-    "PreferredTarget": "gold dust, though precious, blinds the eye when it falls in",
+    "PreferredTarget": "Gold dust is precious, but it clouds the eye when it gets in.",
     "AlternateTargets": [],
     "SearchAliases": [
       "gold dust, though precious, blinds the eye when it falls in"
@@ -131323,7 +131319,7 @@
   },
   {
     "SourceTerm": "長因送客處、憶得別家時",
-    "PreferredTarget": "often, where I see guests off, I remember another family's parting",
+    "PreferredTarget": "Seeing guests off, I often remember when I left home.",
     "AlternateTargets": [
       "seeing off guests recalls another house’s farewell"
     ],
@@ -132099,7 +132095,7 @@
   },
   {
     "SourceTerm": "開我迷雲，令我得入",
-    "PreferredTarget": "you have opened my clouds of delusion and let me enter",
+    "PreferredTarget": "You have cleared the clouds of my delusion and let me enter.",
     "AlternateTargets": [
       "opening my clouds of confusion, you let me enter",
       "clear away my clouds of delusion and let me in"
@@ -134008,10 +134004,8 @@
   },
   {
     "SourceTerm": "難難難，十石油麻樹上攤",
-    "PreferredTarget": "Hard, hard, hard: spreading ten measures of sesame seed over a tree",
-    "AlternateTargets": [
-      "So hard: as if ten stone-measures of sesame had to be spread on a tree"
-    ],
+    "PreferredTarget": "Hard, hard, hard: spreading ten shi of sesame seed on a tree.",
+    "AlternateTargets": [],
     "SearchAliases": [
       "Pang Yun hard sesame on tree",
       "ten measures sesame tree hard"
@@ -139055,7 +139049,7 @@
   },
   {
     "SourceTerm": "驢前馬後漢",
-    "PreferredTarget": "a fellow trailing before donkeys and behind horses",
+    "PreferredTarget": "a fellow in front of the donkey and behind the horse",
     "AlternateTargets": [],
     "SearchAliases": [
       "a fellow trailing before donkeys and behind horses"
@@ -140070,7 +140064,7 @@
   },
   {
     "SourceTerm": "魚行水濁，鳥飛毛落",
-    "PreferredTarget": "A fish stirs the water; a bird sheds a feather",
+    "PreferredTarget": "A fish swims and the water clouds. A bird flies and a feather falls.",
     "AlternateTargets": [
       "Where a fish swims the water clouds, and where a bird flies a feather falls"
     ],
@@ -140969,10 +140963,8 @@
   },
   {
     "SourceTerm": "麻三斤",
-    "PreferredTarget": "three catties of hemp",
-    "AlternateTargets": [
-      "three pounds of hemp"
-    ],
+    "PreferredTarget": "three jin of hemp",
+    "AlternateTargets": [],
     "SearchAliases": [
       "three catties hemp",
       "Dongshan hemp answer",
@@ -141227,7 +141219,7 @@
   },
   {
     "SourceTerm": "黃面老子",
-    "PreferredTarget": "the yellow-faced old fellow, the Zen Buddha",
+    "PreferredTarget": "the yellow-faced old fellow, Śākyamuni Buddha",
     "AlternateTargets": [],
     "SearchAliases": [
       "the yellow-faced old fellow, the Zen Buddha",
