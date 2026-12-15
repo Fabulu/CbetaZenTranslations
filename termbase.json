@@ -3666,7 +3666,7 @@
   },
   {
     "SourceTerm": "一氣不言含有象，萬靈何處謝無私",
-    "PreferredTarget": "one breath speaks no words yet contains all forms, while the myriad beings have nowhere outside its impartiality from which to give thanks",
+    "PreferredTarget": "One vital breath contains all forms without a word. Where can the myriad beings give thanks for its impartiality?",
     "AlternateTargets": [
       "without speaking, one breath contains every form; no being stands outside its impartial reach",
       "one vital breath is wordless but form-bearing, impartial to every being"
@@ -3827,7 +3827,7 @@
   },
   {
     "SourceTerm": "一片月生海、幾家人上樓",
-    "PreferredTarget": "one sea-risen moon viewed from many towers",
+    "PreferredTarget": "One moon rises from the sea. How many people climb their towers?",
     "AlternateTargets": [],
     "SearchAliases": [
       "one sea-risen moon viewed from many towers"
@@ -14120,10 +14120,8 @@
   },
   {
     "SourceTerm": "世間相常",
-    "PreferredTarget": "the world's look stays constant",
-    "AlternateTargets": [
-      "the world keeps its constant look"
-    ],
+    "PreferredTarget": "the world’s forms remain constant",
+    "AlternateTargets": [],
     "SearchAliases": [
       "the world's outward look unchanging",
       "all appearances constant",
@@ -20421,7 +20419,7 @@
   },
   {
     "SourceTerm": "何故自把髻投衙",
-    "PreferredTarget": "Why throw your own hair into the fire?",
+    "PreferredTarget": "Why take yourself to court by your own topknot?",
     "AlternateTargets": [],
     "SearchAliases": [
       "why put your own hair into the flames"
@@ -29934,7 +29932,7 @@
   },
   {
     "SourceTerm": "削圓方竹杖。鞔却紫茸氈",
-    "PreferredTarget": "shave a round bamboo staff square and cover it with purple felt",
+    "PreferredTarget": "Shave a square bamboo staff round and cover it with purple felt.",
     "AlternateTargets": [
       "square a round bamboo staff and cover it with purple felt"
     ],
@@ -44083,9 +44081,9 @@
   },
   {
     "SourceTerm": "天上天下",
-    "PreferredTarget": "throughout heaven and earth",
+    "PreferredTarget": "in the heavens above and the world below",
     "AlternateTargets": [
-      "under all heaven"
+      "throughout heaven and earth"
     ],
     "SearchAliases": [
       "throughout heaven and earth",
@@ -51699,7 +51697,7 @@
   },
   {
     "SourceTerm": "孟春猶寒",
-    "PreferredTarget": "in first spring it is still cold",
+    "PreferredTarget": "it is still cold in the first month of spring",
     "AlternateTargets": [],
     "SearchAliases": [
       "in first spring it is still cold",
@@ -65209,7 +65207,7 @@
   },
   {
     "SourceTerm": "扇子𨁝跳上三十三天，觸著帝釋鼻孔，東海鯉魚打一棒，雨似盆傾",
-    "PreferredTarget": "The fan leaps to the Thirty-three Heavens and brushes Indra nose; strike the East Sea carp once and rain pours like a basin",
+    "PreferredTarget": "The fan leaps to the Heaven of the Thirty-Three and touches Indra's nostrils. It strikes the East Sea carp once, and rain pours as if from an overturned basin.",
     "AlternateTargets": [
       "Yunmen fan vaults to Indra heaven and touches his nose; one blow to the East Sea carp brings a downpour"
     ],
@@ -76361,7 +76359,7 @@
   },
   {
     "SourceTerm": "有水皆含月、無山不帶雲",
-    "PreferredTarget": "moon-holding waters and cloud-bearing mountains",
+    "PreferredTarget": "All waters hold the moon; every mountain wears clouds.",
     "AlternateTargets": [],
     "SearchAliases": [
       "moon-holding waters and cloud-bearing mountains"
@@ -79231,7 +79229,7 @@
   },
   {
     "SourceTerm": "析骨還父",
-    "PreferredTarget": "return the bones to one's father",
+    "PreferredTarget": "Strip off the bones and return them to one's father",
     "AlternateTargets": [],
     "SearchAliases": [
       "return the bones to one's father"
@@ -81774,7 +81772,7 @@
   },
   {
     "SourceTerm": "止濼困魚",
-    "PreferredTarget": "a stopped pool traps the fish",
+    "PreferredTarget": "Fish trapped in a stagnant pool",
     "AlternateTargets": [],
     "SearchAliases": [
       "a stopped pool traps the fish"
@@ -85823,11 +85821,8 @@
   },
   {
     "SourceTerm": "法不孤起，仗境方生",
-    "PreferredTarget": "the teaching never rises alone; it takes a ground to be born",
-    "AlternateTargets": [
-      "no rising without a ground",
-      "circumstances first, then the talk"
-    ],
+    "PreferredTarget": "A teaching does not arise on its own. It arises in response to circumstances.",
+    "AlternateTargets": [],
     "SearchAliases": [
       "the occasioned-teaching couplet",
       "leaning on the ground, the teaching is born",
@@ -96339,7 +96334,7 @@
   },
   {
     "SourceTerm": "當斷不斷、返招其亂",
-    "PreferredTarget": "when what should be cut off is not cut off, disorder returns",
+    "PreferredTarget": "Fail to cut it off when you should, and you bring trouble upon yourself instead.",
     "AlternateTargets": [],
     "SearchAliases": [
       "when what should be cut off is not cut off, disorder returns"
@@ -97700,10 +97695,8 @@
   },
   {
     "SourceTerm": "百億香水海",
-    "PreferredTarget": "a hundred billion seas of fragrant water",
-    "AlternateTargets": [
-      "a hundred billion fragrant-water seas"
-    ],
+    "PreferredTarget": "a hundred yi seas of fragrant water",
+    "AlternateTargets": [],
     "SearchAliases": [
       "a hundred billion seas of fragrant water",
       "a hundred billion fragrant-water seas"
@@ -97793,9 +97786,9 @@
   },
   {
     "SourceTerm": "百尺竿頭",
-    "PreferredTarget": "atop a hundred-foot pole",
+    "PreferredTarget": "atop a hundred-chi pole",
     "AlternateTargets": [
-      "at the top of a hundred-foot pole"
+      "at the top of a hundred-chi pole"
     ],
     "SearchAliases": [
       "hundred-foot pole top",
@@ -98740,10 +98733,9 @@
   },
   {
     "SourceTerm": "目機銖兩",
-    "PreferredTarget": "read the move and weigh the ounces",
+    "PreferredTarget": "discern the move and weigh it precisely",
     "AlternateTargets": [
-      "discern the move and weigh it precisely",
-      "eye the mechanism and weigh the measure"
+      "read the move and weigh it by zhu and liang"
     ],
     "SearchAliases": [
       "read the move",
@@ -115637,7 +115629,7 @@
   },
   {
     "SourceTerm": "藥忌何須鑒作家",
-    "PreferredTarget": "why need a connoisseur test the medicine by its contraindication?",
+    "PreferredTarget": "Why test an adept with what the medicine cannot tolerate?",
     "AlternateTargets": [],
     "SearchAliases": [
       "why need a connoisseur test the medicine by its contraindication?"
@@ -122742,7 +122734,7 @@
   },
   {
     "SourceTerm": "赤土畫簸箕",
-    "PreferredTarget": "draw a winnowing basket on red earth",
+    "PreferredTarget": "Paint a winnowing basket with red clay.",
     "AlternateTargets": [],
     "SearchAliases": [
       "red-earth winnowing basket"
@@ -123373,9 +123365,9 @@
   },
   {
     "SourceTerm": "趺坐",
-    "PreferredTarget": "to take a seated posture",
+    "PreferredTarget": "to sit cross-legged",
     "AlternateTargets": [
-      "to take one’s seat"
+      "to take a cross-legged seat"
     ],
     "SearchAliases": [
       "take a seated posture",
@@ -126149,10 +126141,9 @@
   },
   {
     "SourceTerm": "遇飯喫飯",
-    "PreferredTarget": "when the rice comes, eat the rice",
+    "PreferredTarget": "when a meal comes, eat it",
     "AlternateTargets": [
-      "meet rice, eat rice",
-      "eat rice when it is rice time"
+      "eat when it is mealtime"
     ],
     "SearchAliases": [
       "meet rice eat rice",
@@ -126644,7 +126635,7 @@
   },
   {
     "SourceTerm": "道得即不斬，道不得即斬卻",
-    "PreferredTarget": "If you can say it, I will not cut it; if you cannot, I will cut it down.",
+    "PreferredTarget": "If you can say a word, I will spare the cat. If you cannot, I will cut it down.",
     "AlternateTargets": [],
     "SearchAliases": [
       "If you can say it, I will not cut it; if you cannot, I will cut it down."
@@ -139602,7 +139593,7 @@
   },
   {
     "SourceTerm": "高在絕頂，富在福嚴，樂在天堂，苦在地獄",
-    "PreferredTarget": "High on the summit, rich in paradise, happy in heaven, and miserable in hell.",
+    "PreferredTarget": "Height is on the summit; wealth is at Fuyan; joy is in heaven; suffering is in hell.",
     "AlternateTargets": [],
     "SearchAliases": [
       "Dahui’s summit and hell counterverse"
@@ -139735,7 +139726,7 @@
   },
   {
     "SourceTerm": "高著眼看",
-    "PreferredTarget": "look with your eye held high",
+    "PreferredTarget": "Raise your eyes and look closely.",
     "AlternateTargets": [
       "look closely",
       "pay close attention"
