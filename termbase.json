@@ -9510,10 +9510,9 @@
   },
   {
     "SourceTerm": "不墮諸數",
-    "PreferredTarget": "falls into no enumeration",
+    "PreferredTarget": "to fall into none of the categories",
     "AlternateTargets": [
-      "does not fall among the counted things",
-      "falling outside the categories"
+      "to fall among none of the counted things"
     ],
     "SearchAliases": [
       "beyond enumeration",
@@ -20014,7 +20013,7 @@
   },
   {
     "SourceTerm": "但願空諸所有，慎勿實諸所無",
-    "PreferredTarget": "Empty what you hold; take care not to make what is absent into something real",
+    "PreferredTarget": "May you empty all that you hold, and take care not to make anything real out of what is absent.",
     "AlternateTargets": [
       "Let go of what you have; do not give substance to what is not there"
     ],
@@ -29699,7 +29698,7 @@
   },
   {
     "SourceTerm": "到即不點",
-    "PreferredTarget": "arrived, and so not pointed out",
+    "PreferredTarget": "When you arrive, you do not point it out.",
     "AlternateTargets": [
       "arrival leaves nothing to point to"
     ],
@@ -45933,9 +45932,10 @@
   },
   {
     "SourceTerm": "如何施設",
-    "PreferredTarget": "how will he deploy it",
+    "PreferredTarget": "How is it to be put into practice?",
     "AlternateTargets": [
-      "how would you set it forth"
+      "How would you set it forth?",
+      "How will I put it into practice?"
     ],
     "SearchAliases": [
       "how to deploy",
@@ -63064,7 +63064,7 @@
   },
   {
     "SourceTerm": "應時及節",
-    "PreferredTarget": "answering the hour, hitting the season",
+    "PreferredTarget": "suited to the time and occasion",
     "AlternateTargets": [
       "right for the occasion"
     ],
@@ -66289,7 +66289,7 @@
   },
   {
     "SourceTerm": "投機",
-    "PreferredTarget": "accord with the working",
+    "PreferredTarget": "to respond in accord with the occasion",
     "AlternateTargets": [
       "meet the mechanism"
     ],
@@ -91886,10 +91886,9 @@
   },
   {
     "SourceTerm": "照用同時",
-    "PreferredTarget": "seeing and acting at once",
+    "PreferredTarget": "illumination and action at the same time",
     "AlternateTargets": [
-      "discernment and action together",
-      "illumination and function at the same time"
+      "discernment and action together"
     ],
     "SearchAliases": [
       "seeing and acting at once",
@@ -98679,9 +98678,9 @@
   },
   {
     "SourceTerm": "目前無法",
-    "PreferredTarget": "before your eyes, there is no thing",
+    "PreferredTarget": "No dharma lies before the eyes.",
     "AlternateTargets": [
-      "before your eyes, there is no teaching"
+      "There is no dharma before your eyes."
     ],
     "SearchAliases": [
       "before your eyes there is no thing",
@@ -108287,7 +108286,7 @@
   },
   {
     "SourceTerm": "老婆心切",
-    "PreferredTarget": "an old woman's concern is pressing",
+    "PreferredTarget": "to show urgent, grandmotherly concern",
     "AlternateTargets": [
       "a granny's concern is urgent",
       "old-woman concern pressed to the utmost",
@@ -121295,7 +121294,7 @@
   },
   {
     "SourceTerm": "證龜成鱉",
-    "PreferredTarget": "prove a turtle into a soft-shelled turtle",
+    "PreferredTarget": "argue a turtle into a soft-shelled turtle",
     "AlternateTargets": [],
     "SearchAliases": [
       "prove a turtle into a soft-shelled turtle"
@@ -132442,7 +132441,7 @@
       "Caoshan warning to Yunmen about the bottle example"
     ],
     "Status": "preferred",
-    "Note": "The wording leaves open how Caoshan would positively explain the dharma body.",
+    "Note": "The wording leaves open how Sushan Kuangren would positively explain the dharma body.",
     "CreatedBy": "Fresh provisional author t_9c57bfd6d7ec",
     "WrittenUtc": "2026-11-09T18:42:04.267407+00:00"
   },
@@ -136628,7 +136627,7 @@
   },
   {
     "SourceTerm": "須知背觸拳頭外，別有靈犀一點通",
-    "PreferredTarget": "Beyond the fist's touching and turning away, know there is another point of subtle accord.",
+    "PreferredTarget": "Know that beyond turning away from the fist or touching it, there is still a point of subtle accord.",
     "AlternateTargets": [],
     "SearchAliases": [
       "beyond the fist's touching and turning away, know there is another point of subtle accord."
@@ -141515,7 +141514,7 @@
   },
   {
     "SourceTerm": "點即不到",
-    "PreferredTarget": "point at it and you never arrive",
+    "PreferredTarget": "Point it out, and you do not arrive.",
     "AlternateTargets": [
       "pointed at, it stays unreached"
     ],
