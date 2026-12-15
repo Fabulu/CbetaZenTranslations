@@ -2451,7 +2451,7 @@
   },
   {
     "SourceTerm": "一年將盡夜，萬里未歸人",
-    "PreferredTarget": "The year is nearly gone tonight, and the traveller ten thousand miles away has not come home",
+    "PreferredTarget": "The night the year ends, a traveler ten thousand li away has yet to come home.",
     "AlternateTargets": [],
     "SearchAliases": [
       "the year is nearly gone tonight, and the traveller ten thousand miles away has not come home"
@@ -4215,13 +4215,13 @@
   },
   {
     "SourceTerm": "一稱南無佛，皆已成佛道",
-    "PreferredTarget": "Even one utterance of homage to the Buddha joins the path to buddhahood",
+    "PreferredTarget": "Utter 'Homage to the Buddha' even once, and you have already attained the Buddha Way.",
     "AlternateTargets": [],
     "SearchAliases": [
       "even one utterance of homage to the buddha joins the path to buddhahood"
     ],
     "Status": "preferred",
-    "Note": "The Lotus verse says that a single call of homage to the Buddha has already joined the Buddha Way. Tianan makes understanding the verse decisive: without it, the journey remains long. Baochi asks how this fits Zhaozhou’s refusal even to hear the word Buddha. Hansong mocks the old distinction as overdrawn, while Wuyi reads the unsettled mind as arising through conditions and lacking fixed nature. The later turns test the verse’s promise rather than treating repetition as a mechanical result.",
+    "Note": "The Lotus verse says that a single call of homage to the Buddha has already attained the Buddha Way. Tianan makes understanding the verse decisive: without it, the journey remains long. Baochi asks how this fits Zhaozhou’s refusal even to hear the word Buddha. Hansong mocks the old distinction as overdrawn, while Wuyi reads the unsettled mind as arising through conditions and lacking fixed nature. The later turns test the verse’s promise rather than treating repetition as a mechanical result.",
     "CreatedBy": "r10 fresh construction A2",
     "WrittenUtc": "2026-10-29T15:47:51Z"
   },
@@ -4747,8 +4747,10 @@
   },
   {
     "SourceTerm": "一莖草作丈六金身",
-    "PreferredTarget": "Make a blade of grass into a sixteen-foot golden body",
-    "AlternateTargets": [],
+    "PreferredTarget": "make a blade of grass into a sixteen-chi golden body",
+    "AlternateTargets": [
+      "make a blade of grass into a towering golden Buddha body"
+    ],
     "SearchAliases": [
       "make a blade of grass into a sixteen-foot golden body"
     ],
@@ -4900,10 +4902,10 @@
   },
   {
     "SourceTerm": "一行三昧",
-    "PreferredTarget": "single conduct in every activity",
+    "PreferredTarget": "samādhi of one practice",
     "AlternateTargets": [
-      "one-act complete command",
-      "complete command of the single conduct"
+      "single-practice samādhi",
+      "samādhi of a single practice"
     ],
     "SearchAliases": [
       "single conduct in every activity",
@@ -5719,9 +5721,9 @@
   },
   {
     "SourceTerm": "丈六金身",
-    "PreferredTarget": "the sixteen-foot golden body",
+    "PreferredTarget": "the sixteen-chi golden body",
     "AlternateTargets": [
-      "a sixteen-foot golden buddha-body"
+      "a sixteen-chi golden Buddha body"
     ],
     "SearchAliases": [
       "the sixteen-foot golden body"
@@ -9180,8 +9182,10 @@
   },
   {
     "SourceTerm": "不喚作竹篦則背",
-    "PreferredTarget": "If you do not call it a bamboo slip, you miss it too.",
-    "AlternateTargets": [],
+    "PreferredTarget": "if you don’t call it a bamboo switch, you turn away from it",
+    "AlternateTargets": [
+      "refuse to call it a bamboo switch and you deny what it is"
+    ],
     "SearchAliases": [
       "denying the ordinary name also fails the naming test"
     ],
@@ -9769,7 +9773,7 @@
   },
   {
     "SourceTerm": "不幸臨濟之道至，吾將墜於地矣",
-    "PreferredTarget": "The way of Linji may, to my misfortune, fall to the ground.",
+    "PreferredTarget": "To my misfortune, Linji's Way has come down to me and may fall to the ground with me.",
     "AlternateTargets": [
       "I fear Linji's teaching will collapse in my hands."
     ],
@@ -11761,7 +11765,7 @@
   },
   {
     "SourceTerm": "不解不結時如何",
-    "PreferredTarget": "What about when it is neither opened nor closed?",
+    "PreferredTarget": "What if you neither begin nor release the retreat?",
     "AlternateTargets": [],
     "SearchAliases": [
       "neither opened nor closed"
@@ -14053,7 +14057,7 @@
   },
   {
     "SourceTerm": "世界闊一尺，古鏡闊一尺",
-    "PreferredTarget": "If the world is a foot wide, the ancient mirror is a foot wide",
+    "PreferredTarget": "If the world is one chi wide, the ancient mirror is one chi wide",
     "AlternateTargets": [],
     "SearchAliases": [
       "if the world is a foot wide, the ancient mirror is a foot wide"
@@ -14559,7 +14563,7 @@
   },
   {
     "SourceTerm": "久雨不晴，浸爛衲僧鼻孔",
-    "PreferredTarget": "Long rain without clearing has soaked through a monk's nose.",
+    "PreferredTarget": "The rain never lets up. It has soaked a monk's nostrils to rot.",
     "AlternateTargets": [],
     "SearchAliases": [
       "Long rain without clearing has soaked through a monk's nose."
@@ -27318,7 +27322,7 @@
   },
   {
     "SourceTerm": "八兩半斤",
-    "PreferredTarget": "eight ounces, half a catty",
+    "PreferredTarget": "eight liang, half a jin",
     "AlternateTargets": [],
     "SearchAliases": [
       "half a catty, eight ounces",
@@ -31304,7 +31308,7 @@
   },
   {
     "SourceTerm": "十世古今，始終不離於當念",
-    "PreferredTarget": "ten generations, past and present, never leave this present thought",
+    "PreferredTarget": "the ten times, past and present, never leave the present thought from beginning to end",
     "AlternateTargets": [],
     "SearchAliases": [
       "past and present within one present thought",
@@ -38028,7 +38032,7 @@
   },
   {
     "SourceTerm": "善為飛猿，嶺峻好看",
-    "PreferredTarget": "If you are to be a flying ape, watch the steep ridge carefully.",
+    "PreferredTarget": "Take care, flying ape. Watch out for the steep ridge.",
     "AlternateTargets": [],
     "SearchAliases": [
       "flying ape on the steep ridge"
@@ -38250,7 +38254,7 @@
   },
   {
     "SourceTerm": "喚作如如、早是變了",
-    "PreferredTarget": "to call it 'thus, thus' is already to have changed it",
+    "PreferredTarget": "To call it 'suchness' is already to have changed it.",
     "AlternateTargets": [
       "calling it 'suchness' already alters it"
     ],
@@ -38260,7 +38264,7 @@
       "thus thus already changed"
     ],
     "Status": "preferred",
-    "Note": "The saying turns on the act of naming: even the approving formula 'thus, thus' changes what it purports to leave unmoved.",
+    "Note": "The saying turns on the act of naming: even the approving formula 'suchness' changes what it purports to leave unmoved.",
     "CreatedBy": "Codex Lane C C153-160 full-case construction",
     "WrittenUtc": "2026-07-19T06:56:14.502545+00:00"
   },
@@ -38341,8 +38345,10 @@
   },
   {
     "SourceTerm": "喚作竹篦則觸，不喚作竹篦則背",
-    "PreferredTarget": "Call it a bamboo pointer and you collide with it; refuse to call it that and you turn away from it.",
-    "AlternateTargets": [],
+    "PreferredTarget": "call it a bamboo switch and you run up against it; refuse to call it that and you turn away from it",
+    "AlternateTargets": [
+      "call it a bamboo switch and you collide with it; deny the name and you turn away"
+    ],
     "SearchAliases": [
       "Call it a bamboo pointer and you collide with it; refuse to call it that and you turn away from it"
     ],
@@ -41262,9 +41268,9 @@
   },
   {
     "SourceTerm": "塞北千人帳，江南萬斛船",
-    "PreferredTarget": "A thousand-person tent north of the frontier; a ten-thousand-bushel ship south of the river",
+    "PreferredTarget": "A thousand-person tent north of the frontier, a ten-thousand-hu ship south of the river",
     "AlternateTargets": [
-      "In the northern borderlands, a tent for a thousand; in the south, a ship carrying ten thousand bushels"
+      "In the northern borderlands, a tent for a thousand. In the south, a ship carrying ten thousand hu."
     ],
     "SearchAliases": [
       "northern thousand person tent southern huge ship Chan",
@@ -45268,7 +45274,7 @@
   },
   {
     "SourceTerm": "奴見婢慇懃",
-    "PreferredTarget": "a maid becomes attentive on seeing the house servant",
+    "PreferredTarget": "A servant grows attentive upon seeing a maid.",
     "AlternateTargets": [],
     "SearchAliases": [
       "servant sees maid",
@@ -49231,8 +49237,10 @@
   },
   {
     "SourceTerm": "如何是第一義",
-    "PreferredTarget": "What is the first principle?",
-    "AlternateTargets": [],
+    "PreferredTarget": "what is the ultimate meaning?",
+    "AlternateTargets": [
+      "what is the highest meaning?"
+    ],
     "SearchAliases": [
       "what is the highest meaning"
     ],
@@ -50907,7 +50915,7 @@
   },
   {
     "SourceTerm": "始知臨濟道出常情",
-    "PreferredTarget": "Only now do I see that Linji spoke from ordinary experience.",
+    "PreferredTarget": "Only now do I see that Linji's teaching goes beyond ordinary thinking.",
     "AlternateTargets": [],
     "SearchAliases": [
       "now I understand that Linji spoke from ordinary experience"
@@ -53966,7 +53974,7 @@
   },
   {
     "SourceTerm": "寸釘入木",
-    "PreferredTarget": "a one-inch nail driven into wood",
+    "PreferredTarget": "a one-cun nail driven into wood",
     "AlternateTargets": [],
     "SearchAliases": [
       "a one-inch nail driven into wood"
@@ -63742,13 +63750,13 @@
   },
   {
     "SourceTerm": "我在青州做一領布衫，重七斤",
-    "PreferredTarget": "I made a cloth shirt in Qingzhou; it weighed seven pounds",
+    "PreferredTarget": "I made a cloth shirt in Qingzhou. It weighed seven jin.",
     "AlternateTargets": [],
     "SearchAliases": [
       "i made a cloth shirt in qingzhou; it weighed seven pounds"
     ],
     "Status": "preferred",
-    "Note": "A monk asks Zhaozhou where the one returns if the many things return to one. Zhaozhou says, “I made a cloth shirt in Qingzhou; it weighed seven pounds.” Baichi gives this answer to a needleworker, asking him to examine it closely instead of making the scriptures into a garment to fit himself. Lianyue asks his assembly whether the shirt and the monk’s question are related, then rejects their offered explanations. Yuechuang repeats the case but says he would answer the same question differently. Juelang uses it in conversation with a lay follower who wants a fixed object for practice, pressing him to break through the old words. The shirt stays concrete while each later teacher tests how a listener handles it.",
+    "Note": "A monk asks Zhaozhou where the one returns if the many things return to one. Zhaozhou says, “I made a cloth shirt in Qingzhou. It weighed seven jin..” Baichi gives this answer to a needleworker, asking him to examine it closely instead of making the scriptures into a garment to fit himself. Lianyue asks his assembly whether the shirt and the monk’s question are related, then rejects their offered explanations. Yuechuang repeats the case but says he would answer the same question differently. Juelang uses it in conversation with a lay follower who wants a fixed object for practice, pressing him to break through the old words. The shirt stays concrete while each later teacher tests how a listener handles it.",
     "CreatedBy": "r10 fresh construction A2",
     "WrittenUtc": "2026-10-29T06:40:58Z"
   },
@@ -65680,7 +65688,7 @@
   },
   {
     "SourceTerm": "打起黃鶯兒，莫教枝上啼",
-    "PreferredTarget": "Wake the yellow orioles; do not let them sing in the branches.",
+    "PreferredTarget": "Drive the yellow oriole away. Do not let it sing on the branch.",
     "AlternateTargets": [],
     "SearchAliases": [
       "wake the orioles"
@@ -66784,8 +66792,10 @@
   },
   {
     "SourceTerm": "拄杖子忍俊不禁",
-    "PreferredTarget": "The staff cannot hold back its laughter",
-    "AlternateTargets": [],
+    "PreferredTarget": "the staff cannot hold back",
+    "AlternateTargets": [
+      "the staff cannot restrain its reaction"
+    ],
     "SearchAliases": [
       "the staff cannot hold back its laughter"
     ],
@@ -76834,7 +76844,7 @@
   },
   {
     "SourceTerm": "朝旆幾時到任",
-    "PreferredTarget": "When did your official banner arrive at your post?",
+    "PreferredTarget": "When did you take up your post?",
     "AlternateTargets": [],
     "SearchAliases": [
       "when did you take up your appointment"
@@ -77577,7 +77587,7 @@
   },
   {
     "SourceTerm": "未生以前",
-    "PreferredTarget": "before one’s parents were born",
+    "PreferredTarget": "before birth",
     "AlternateTargets": [],
     "SearchAliases": [
       "before one’s parents were born",
@@ -77590,7 +77600,7 @@
   },
   {
     "SourceTerm": "未見南泉時如何",
-    "PreferredTarget": "What was it like before seeing Nansen?",
+    "PreferredTarget": "What was it like before you met Nanquan?",
     "AlternateTargets": [],
     "SearchAliases": [
       "before meeting Nansen"
@@ -80325,9 +80335,9 @@
   },
   {
     "SourceTerm": "棒下無生忍",
-    "PreferredTarget": "acceptance of the unborn under the staff",
+    "PreferredTarget": "acceptance of nonarising under the staff",
     "AlternateTargets": [
-      "unborn acceptance beneath a blow"
+      "acceptance of nonarising beneath the staff"
     ],
     "SearchAliases": [
       "staff and unborn acceptance",
@@ -82090,7 +82100,7 @@
   },
   {
     "SourceTerm": "正當十五日，且道用鉤即是",
-    "PreferredTarget": "On the fifteenth day itself, say: should one use the hook or the awl?",
+    "PreferredTarget": "On the fifteenth day itself, tell me: is using the hook right?",
     "AlternateTargets": [],
     "SearchAliases": [
       "fifteenth day hook or awl"
@@ -82669,7 +82679,7 @@
   },
   {
     "SourceTerm": "此處宜建一梵剎",
-    "PreferredTarget": "A Brahma monastery should be built here",
+    "PreferredTarget": "A monastery should be built here.",
     "AlternateTargets": [],
     "SearchAliases": [
       "pointing instruction before the blade-of-grass monastery gesture"
@@ -83464,9 +83474,9 @@
   },
   {
     "SourceTerm": "殺人須見血，為人須為徹",
-    "PreferredTarget": "If you strike, draw blood; if you help someone, see it through completely",
+    "PreferredTarget": "If you kill, draw blood. If you help someone, see it through.",
     "AlternateTargets": [
-      "A decisive blow must leave its mark; helping a person must be carried to the end"
+      "A decisive blow must leave its mark. Help for someone must be carried to the end."
     ],
     "SearchAliases": [
       "Chan decisive intervention thorough help",
@@ -91186,9 +91196,9 @@
   },
   {
     "SourceTerm": "無生法忍",
-    "PreferredTarget": "acceptance of the unborn",
+    "PreferredTarget": "patient acceptance of the nonarising of phenomena",
     "AlternateTargets": [
-      "receptivity to non-arising"
+      "acceptance of the nonarising of dharmas"
     ],
     "SearchAliases": [
       "unborn acceptance",
@@ -91255,9 +91265,10 @@
   },
   {
     "SourceTerm": "無相三昧",
-    "PreferredTarget": "formless complete command",
+    "PreferredTarget": "samādhi without marks",
     "AlternateTargets": [
-      "complete command without form"
+      "signless samādhi",
+      "formless samādhi"
     ],
     "SearchAliases": [
       "formless dhyana",
@@ -91336,7 +91347,7 @@
   },
   {
     "SourceTerm": "無絃琴",
-    "PreferredTarget": "a stringless lute",
+    "PreferredTarget": "a stringless qin",
     "AlternateTargets": [],
     "SearchAliases": [
       "a stringless lute",
@@ -91728,7 +91739,7 @@
   },
   {
     "SourceTerm": "焦塼打著連底凍",
-    "PreferredTarget": "A scorched tile strikes the whole frozen bottom.",
+    "PreferredTarget": "A scorched tile strikes what is frozen to the bottom.",
     "AlternateTargets": [],
     "SearchAliases": [
       "scorched tile strikes frozen bottom"
@@ -92578,7 +92589,7 @@
   },
   {
     "SourceTerm": "爭知無情解說法",
-    "PreferredTarget": "If you do not hear it, how do you know the insentient can preach?",
+    "PreferredTarget": "How do you know that insentient things can teach the Dharma?",
     "AlternateTargets": [],
     "SearchAliases": [
       "knowing the insentient preach without hearing"
@@ -93577,7 +93588,7 @@
   },
   {
     "SourceTerm": "狗銜赦書，諸侯避道",
-    "PreferredTarget": "A dog carries a pardon decree, and the lords give way.",
+    "PreferredTarget": "A dog carries a pardon decree in its mouth, and the lords give way.",
     "AlternateTargets": [],
     "SearchAliases": [
       "dog carries pardon lords give way",
@@ -98987,7 +98998,7 @@
   },
   {
     "SourceTerm": "直得口似匾檐",
-    "PreferredTarget": "He was left completely tongue-tied.",
+    "PreferredTarget": "He was left with his mouth flat as a carrying pole.",
     "AlternateTargets": [],
     "SearchAliases": [
       "his mouth went flat and speech failed"
@@ -103921,7 +103932,7 @@
   },
   {
     "SourceTerm": "萬里無雲，青天猶在",
-    "PreferredTarget": "With no cloud for ten thousand miles, the blue sky is still there.",
+    "PreferredTarget": "There is not a cloud for ten thousand li. The blue sky is still there.",
     "AlternateTargets": [],
     "SearchAliases": [
       "cloudless sky still remains"
@@ -103933,7 +103944,7 @@
   },
   {
     "SourceTerm": "萬里無雲萬里天",
-    "PreferredTarget": "For ten thousand miles, no clouds; for ten thousand miles, sky.",
+    "PreferredTarget": "Ten thousand li without a cloud, ten thousand li of sky.",
     "AlternateTargets": [],
     "SearchAliases": [
       "vast cloudless sky"
@@ -110120,9 +110131,9 @@
   },
   {
     "SourceTerm": "腰纏十萬貫",
-    "PreferredTarget": "ten thousand strings of cash around the waist",
+    "PreferredTarget": "a hundred thousand strings of cash around the waist",
     "AlternateTargets": [
-      "wearing ten thousand strings of cash"
+      "wearing a hundred thousand strings of cash"
     ],
     "SearchAliases": [
       "ten thousand cash at the waist",
@@ -111327,7 +111338,7 @@
   },
   {
     "SourceTerm": "與老僧作箇無縫塔",
-    "PreferredTarget": "Build this old monk a seamless tower.",
+    "PreferredTarget": "Build this old monk a seamless stupa.",
     "AlternateTargets": [],
     "SearchAliases": [
       "National Teacher Huizhong request to Emperor Suzong"
@@ -116277,7 +116288,7 @@
   },
   {
     "SourceTerm": "蟭螟眼裏著不滿",
-    "PreferredTarget": "Not even room for it in a tiny insects eye.",
+    "PreferredTarget": "It would not fill even a tiny insect's eye.",
     "AlternateTargets": [],
     "SearchAliases": [
       "too small to fit in a tiny insects eye"
@@ -118597,7 +118608,7 @@
   },
   {
     "SourceTerm": "觀音妙智力，能救世間苦",
-    "PreferredTarget": "Guanyin's wondrous power of wisdom can rescue suffering in the world.",
+    "PreferredTarget": "Guanyin’s wondrous power of wisdom can deliver the world from suffering",
     "AlternateTargets": [],
     "SearchAliases": [
       "Guanyin's wondrous power of wisdom can rescue suffering in the world",
@@ -119931,9 +119942,9 @@
   },
   {
     "SourceTerm": "說得一丈，不如行得一尺",
-    "PreferredTarget": "ten feet of talk are worth less than one foot of action",
+    "PreferredTarget": "Ten chi of talk are worth less than one chi of action",
     "AlternateTargets": [
-      "better one foot of doing than ten feet of saying"
+      "better one chi of doing than ten chi of saying"
     ],
     "SearchAliases": [
       "talk less, do more",
@@ -121263,7 +121274,7 @@
   },
   {
     "SourceTerm": "謾曹山一人即得",
-    "PreferredTarget": "You may fool Caoshan alone, but what about the eyes of the sages?",
+    "PreferredTarget": "You might get away with fooling Caoshan alone.",
     "AlternateTargets": [],
     "SearchAliases": [
       "fooling Caoshan"
@@ -124908,11 +124919,8 @@
   },
   {
     "SourceTerm": "逆順縱横",
-    "PreferredTarget": "against and with, vertical and horizontal",
-    "AlternateTargets": [
-      "contrary or compliant, freely across",
-      "in reversal and accord, every direction"
-    ],
+    "PreferredTarget": "freely in every direction, in adversity or accord",
+    "AlternateTargets": [],
     "SearchAliases": [
       "contrary or compliant, freely across",
       "in reversal and accord, every direction",
@@ -127252,7 +127260,7 @@
   },
   {
     "SourceTerm": "遺我徑寸璧",
-    "PreferredTarget": "he presented me with a one-inch jade disk",
+    "PreferredTarget": "he gave me a jade disc one cun across",
     "AlternateTargets": [],
     "SearchAliases": [
       "one-inch jade disk presented to me",
@@ -130671,7 +130679,7 @@
   },
   {
     "SourceTerm": "錯認定盤星",
-    "PreferredTarget": "mistake it for the fixed pointer on a scale",
+    "PreferredTarget": "mistake it for the fixed mark on a steelyard",
     "AlternateTargets": [],
     "SearchAliases": [
       "mistake it for the fixed pointer on a scale"
@@ -134218,7 +134226,7 @@
   },
   {
     "SourceTerm": "雪峰與我同條生，不與我同條死",
-    "PreferredTarget": "Xuefeng and I live on the same branch, but do not die on the same branch",
+    "PreferredTarget": "Xuefeng and I were born on the same branch, but we do not die on the same branch.",
     "AlternateTargets": [
       "Xuefeng and I share a branch in life, yet not in death"
     ],
@@ -135526,7 +135534,7 @@
   },
   {
     "SourceTerm": "青州布衫重七斤，意旨如何",
-    "PreferredTarget": "What is meant by the Qingzhou cloth shirt weighing seven pounds?",
+    "PreferredTarget": "What is the meaning of the Qingzhou cloth shirt weighing seven jin?",
     "AlternateTargets": [],
     "SearchAliases": [
       "meaning of the seven-pound Qingzhou cloth shirt"
@@ -135948,7 +135956,7 @@
   },
   {
     "SourceTerm": "面皮厚三寸",
-    "PreferredTarget": "facial skin three inches thick",
+    "PreferredTarget": "a face three cun thick",
     "AlternateTargets": [],
     "SearchAliases": [
       "facial skin three inches thick"
@@ -138247,9 +138255,9 @@
   },
   {
     "SourceTerm": "首山竹篦",
-    "PreferredTarget": "Shoushan's bamboo staff",
+    "PreferredTarget": "Shoushan’s bamboo switch",
     "AlternateTargets": [
-      "bamboo staff of Shoushan"
+      "bamboo switch of Shoushan"
     ],
     "SearchAliases": [
       "Shoushan bamboo staff case",
@@ -142231,7 +142239,7 @@
   },
   {
     "SourceTerm": "龜毛長三尺",
-    "PreferredTarget": "turtle hair three feet long",
+    "PreferredTarget": "turtle hair three chi long",
     "AlternateTargets": [],
     "SearchAliases": [
       "turtle hair three feet long"
