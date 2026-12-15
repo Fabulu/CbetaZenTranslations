@@ -572,7 +572,7 @@
   },
   {
     "SourceTerm": "一切所須，我悉有之",
-    "PreferredTarget": "I have everything you need—except those three things.",
+    "PreferredTarget": "I have everything you need.",
     "AlternateTargets": [],
     "SearchAliases": [
       "I have everything, except the three requests"
@@ -1444,9 +1444,9 @@
   },
   {
     "SourceTerm": "一句當天，八萬門永絕生死",
-    "PreferredTarget": "One sentence fills the sky; the myriad gates end birth and death",
+    "PreferredTarget": "one phrase fills the sky; the eighty thousand gates end birth and death forever",
     "AlternateTargets": [
-      "One utterance spans the sky and every gate cuts off birth and death"
+      "one phrase fills the heavens; the myriad gates end birth and death for good"
     ],
     "SearchAliases": [
       "one sentence fills the sky",
@@ -4162,9 +4162,10 @@
   },
   {
     "SourceTerm": "一相三昧",
-    "PreferredTarget": "one-mark complete command",
+    "PreferredTarget": "samādhi of the single mark",
     "AlternateTargets": [
-      "complete command of one mark"
+      "one-mark samādhi",
+      "composure without dwelling in appearances"
     ],
     "SearchAliases": [
       "one-mark complete command",
@@ -4632,7 +4633,7 @@
   },
   {
     "SourceTerm": "一般恁麼道，為甚麼却成鬼窟去",
-    "PreferredTarget": "The same words are spoken; why does that become work in a ghost cave?",
+    "PreferredTarget": "The words are the same. Why does this turn into a ghost cave?",
     "AlternateTargets": [
       "If the saying is identical, why does it land in a ghost cave?"
     ],
@@ -5091,10 +5092,9 @@
   },
   {
     "SourceTerm": "一輪明月",
-    "PreferredTarget": "one wheel of bright moon",
+    "PreferredTarget": "a bright, round moon",
     "AlternateTargets": [
-      "a single disk of moonlight",
-      "one round shining moon"
+      "the bright disk of the moon"
     ],
     "SearchAliases": [
       "the single bright moon",
@@ -5517,9 +5517,9 @@
   },
   {
     "SourceTerm": "七尺單前",
-    "PreferredTarget": "at one’s seven-foot place on the monastic platform",
+    "PreferredTarget": "at one’s allotted place on the monastic platform",
     "AlternateTargets": [
-      "before one’s seven-foot place on the sitting platform"
+      "at one’s seven-chi place on the monastic platform"
     ],
     "SearchAliases": [
       "seven-foot place",
@@ -7182,9 +7182,9 @@
   },
   {
     "SourceTerm": "三界唯心、萬法唯識",
-    "PreferredTarget": "mind-only three realms and consciousness-only myriad things",
+    "PreferredTarget": "the three realms are mind only; all phenomena are consciousness only",
     "AlternateTargets": [
-      "three realms are mind alone and all things are consciousness alone"
+      "the three realms are nothing but mind; the myriad phenomena are nothing but consciousness"
     ],
     "SearchAliases": [
       "three realms only mind",
@@ -7621,7 +7621,7 @@
   },
   {
     "SourceTerm": "三通皷罷，簇簇上來",
-    "PreferredTarget": "After three drum beats, gather in a cluster.",
+    "PreferredTarget": "Three rounds of drumming end, and they come up in clusters.",
     "AlternateTargets": [],
     "SearchAliases": [
       "After three drum beats, gather in a cluster."
@@ -9192,8 +9192,10 @@
   },
   {
     "SourceTerm": "不喚作竹篦即背",
-    "PreferredTarget": "if one does not call it a bamboo comb, one turns away from it",
-    "AlternateTargets": [],
+    "PreferredTarget": "if you don’t call it a bamboo switch, you deny what it is",
+    "AlternateTargets": [
+      "if you do not call it a bamboo switch, you turn away from it"
+    ],
     "SearchAliases": [
       "not calling it a bamboo comb turns away"
     ],
@@ -14737,9 +14739,9 @@
   },
   {
     "SourceTerm": "九旬禁足",
-    "PreferredTarget": "ninety days with feet confined",
+    "PreferredTarget": "ninety days of retreat confinement",
     "AlternateTargets": [
-      "the ninety-day confinement"
+      "ninety days within the retreat grounds"
     ],
     "SearchAliases": [
       "ninety-day confinement",
@@ -21116,7 +21118,7 @@
   },
   {
     "SourceTerm": "佛法已蒙師指示，未審畢竟事如何",
-    "PreferredTarget": "The Buddha and Dharma have been explained; what, then, is the ultimate matter?",
+    "PreferredTarget": "You have already shown me the Buddha's teaching. May I ask what the ultimate matter is?",
     "AlternateTargets": [],
     "SearchAliases": [
       "The Buddha and Dharma have been explained; what, then, is the ultimate matter?"
@@ -25733,7 +25735,7 @@
   },
   {
     "SourceTerm": "兄弟但改往修來，若不改，大有著你處在",
-    "PreferredTarget": "Brothers, change your past and cultivate what is to come; if you do not change, there will be plenty to hold against you.",
+    "PreferredTarget": "Brothers, just correct your past faults and cultivate better conduct from now on. If you do not change, there will be plenty to hold against you.",
     "AlternateTargets": [],
     "SearchAliases": [
       "Zhaozhou on changing the past and future"
@@ -28823,10 +28825,10 @@
   },
   {
     "SourceTerm": "出身",
-    "PreferredTarget": "emerge bodily",
+    "PreferredTarget": "to emerge; to find a way out",
     "AlternateTargets": [
-      "find a way out",
-      "a way out"
+      "to come forth",
+      "a way out (in 出身路)"
     ],
     "SearchAliases": [
       "emerge bodily",
@@ -31289,7 +31291,7 @@
   },
   {
     "SourceTerm": "十世古今",
-    "PreferredTarget": "the ten worlds and all times",
+    "PreferredTarget": "the ten times, past and present",
     "AlternateTargets": [],
     "SearchAliases": [
       "the ten periods of time",
@@ -31943,9 +31945,9 @@
   },
   {
     "SourceTerm": "千人萬人",
-    "PreferredTarget": "a thousand men and ten thousand men",
+    "PreferredTarget": "a thousand people, ten thousand people",
     "AlternateTargets": [
-      "the whole crowd of people"
+      "thousands upon thousands of people"
     ],
     "SearchAliases": [
       "the whole crowd",
@@ -34857,13 +34859,13 @@
   },
   {
     "SourceTerm": "只此見聞非見聞，無餘聲色可呈君",
-    "PreferredTarget": "This very seeing and hearing are beyond seeing and hearing; no further sights or sounds can be shown to you",
+    "PreferredTarget": "This very seeing and hearing are not seeing and hearing. There are no other sounds or forms to present to you.",
     "AlternateTargets": [],
     "SearchAliases": [
       "this very seeing and hearing are beyond seeing and hearing; no further sights or sounds can be shown to you"
     ],
     "Status": "preferred",
-    "Note": "“This very seeing and hearing are beyond seeing and hearing” is followed by a refusal to present any further sight or sound. Feiyin uses the pair to explain why a view of seeing cannot stand apart from what appears. Qianyan raises a whisk and asks the assembly what it sees and hears before voicing the lines. Hanxiu strikes his seat and repeats the challenge. Huiyue recasts the verse in a birthday sermon. The paradox asks for a response to what is already before the hearer.",
+    "Note": "“This very seeing and hearing are not seeing and hearing” is followed by a refusal to present any further sight or sound. Feiyin uses the pair to explain why a view of seeing cannot stand apart from what appears. Qianyan raises a whisk and asks the assembly what it sees and hears before voicing the lines. Hanxiu strikes his seat and repeats the challenge. Huiyue recasts the verse in a birthday sermon. The paradox asks for a response to what is already before the hearer.",
     "CreatedBy": "r10 fresh construction A2",
     "WrittenUtc": "2026-10-29T18:05:34Z"
   },
@@ -39183,7 +39185,7 @@
   },
   {
     "SourceTerm": "四大本空",
-    "PreferredTarget": "the four greats are empty from the start",
+    "PreferredTarget": "the four elements are empty from the start",
     "AlternateTargets": [
       "the body's four elements originally empty"
     ],
@@ -40816,8 +40818,10 @@
   },
   {
     "SourceTerm": "垂絲千尺",
-    "PreferredTarget": "let the line hang a thousand feet",
-    "AlternateTargets": [],
+    "PreferredTarget": "let the fishing line hang a thousand chi",
+    "AlternateTargets": [
+      "let down a fishing line a thousand chi"
+    ],
     "SearchAliases": [
       "let the line hang a thousand feet",
       "lower the line a thousand feet"
@@ -40829,7 +40833,7 @@
   },
   {
     "SourceTerm": "垂絲千尺、意在深潭",
-    "PreferredTarget": "to hang a line a thousand feet, intent on the deep pool",
+    "PreferredTarget": "hang a line a thousand chi, intent on the deep pool",
     "AlternateTargets": [],
     "SearchAliases": [
       "to hang a line a thousand feet, intent on the deep pool"
@@ -41778,10 +41782,9 @@
   },
   {
     "SourceTerm": "外息諸緣",
-    "PreferredTarget": "outside, rest all conditions",
+    "PreferredTarget": "outwardly, let go of all involvements",
     "AlternateTargets": [
-      "rest every outer condition",
-      "outwardly let all conditions rest"
+      "cease involvement with external conditions"
     ],
     "SearchAliases": [
       "rest the outer conditions",
@@ -42225,7 +42228,7 @@
   },
   {
     "SourceTerm": "夜靜水寒魚不食、滿船空載月明歸",
-    "PreferredTarget": "the moonlit return of an empty fishing boat",
+    "PreferredTarget": "The night is still, the water cold, and the fish will not bite. The boat comes home empty of fish and full of moonlight.",
     "AlternateTargets": [],
     "SearchAliases": [
       "the moonlit return of an empty fishing boat"
@@ -54784,7 +54787,7 @@
   },
   {
     "SourceTerm": "小知不及大知，小年不及大年",
-    "PreferredTarget": "Lesser understanding does not match greater understanding; fewer years do not match more years.",
+    "PreferredTarget": "Lesser understanding falls short of greater understanding, and a shorter lifespan falls short of a longer one.",
     "AlternateTargets": [],
     "SearchAliases": [
       "lesser understanding greater understanding",
@@ -56380,7 +56383,7 @@
   },
   {
     "SourceTerm": "布袋裏盛錐子，不出頭是好手",
-    "PreferredTarget": "A sharp point kept inside a cloth bag shows skill by not sticking out.",
+    "PreferredTarget": "Put an awl in a cloth bag. It takes a skilled hand to keep the point from sticking out.",
     "AlternateTargets": [],
     "SearchAliases": [
       "keep the awl in the bag"
@@ -61515,7 +61518,7 @@
   },
   {
     "SourceTerm": "思量箇不思量底",
-    "PreferredTarget": "I am thinking what cannot be thought.",
+    "PreferredTarget": "I am thinking of not thinking.",
     "AlternateTargets": [],
     "SearchAliases": [
       "Yaoshan’s paradoxical reply about his sitting"
@@ -67116,10 +67119,9 @@
   },
   {
     "SourceTerm": "拈花微笑",
-    "PreferredTarget": "hold up a flower and smile",
+    "PreferredTarget": "the Buddha raises a flower and Kāśyapa smiles",
     "AlternateTargets": [
-      "the flower-and-smile case",
-      "holding up the flower, smiling"
+      "the Buddha’s raised flower and Kāśyapa’s smile"
     ],
     "SearchAliases": [
       "flower sermon",
@@ -68812,9 +68814,9 @@
   },
   {
     "SourceTerm": "摩尼珠",
-    "PreferredTarget": "the responsive jewel",
+    "PreferredTarget": "maṇi jewel",
     "AlternateTargets": [
-      "the color-following jewel"
+      "the color-responsive jewel"
     ],
     "SearchAliases": [
       "the wish-fulfilling jewel",
@@ -79046,8 +79048,10 @@
   },
   {
     "SourceTerm": "東西南北",
-    "PreferredTarget": "all quarters at once",
-    "AlternateTargets": [],
+    "PreferredTarget": "east, west, south, and north",
+    "AlternateTargets": [
+      "in all four directions"
+    ],
     "SearchAliases": [
       "everywhere at once",
       "any direction you please"
@@ -82324,7 +82328,7 @@
   },
   {
     "SourceTerm": "此去西天路，迢迢十萬餘",
-    "PreferredTarget": "The road from here to India stretches far, more than a hundred thousand miles.",
+    "PreferredTarget": "The long road from here to India stretches for more than a hundred thousand li.",
     "AlternateTargets": [],
     "SearchAliases": [
       "the long road to India"
@@ -88672,7 +88676,7 @@
   },
   {
     "SourceTerm": "溪聲便是廣長舌，山色豈非清淨身",
-    "PreferredTarget": "stream sound as broad tongue and mountain color as pure body",
+    "PreferredTarget": "The sound of the stream is the broad, long tongue. Aren't the colors of the mountains the pure body?",
     "AlternateTargets": [
       "the stream’s broad tongue and the mountain’s pure body"
     ],
@@ -89344,7 +89348,7 @@
   },
   {
     "SourceTerm": "火熱風動搖，水濕地堅固",
-    "PreferredTarget": "Fire heats and wind moves; water moistens and earth remains firm.",
+    "PreferredTarget": "Fire is hot and wind stirs. Water is wet and earth is firm.",
     "AlternateTargets": [],
     "SearchAliases": [
       "fire heats wind moves water moistens earth"
@@ -93463,7 +93467,7 @@
   },
   {
     "SourceTerm": "狗啣赦書，諸侯避道",
-    "PreferredTarget": "A dog carries an amnesty proclamation; the lords clear the road.",
+    "PreferredTarget": "A dog carries an amnesty proclamation in its mouth, and the lords make way.",
     "AlternateTargets": [],
     "SearchAliases": [
       "dog carrying an amnesty proclamation",
@@ -93515,10 +93519,10 @@
   },
   {
     "SourceTerm": "狗子無佛性",
-    "PreferredTarget": "Zhaozhou's dog-and-buddha-nature case",
+    "PreferredTarget": "the dog has no buddha-nature",
     "AlternateTargets": [
-      "the dog has no buddha-nature case",
-      "Zhaozhou's dog saying"
+      "Zhaozhou’s dog-and-buddha-nature case",
+      "the dog has no Buddha-nature (case title)"
     ],
     "SearchAliases": [
       "Zhaozhou dog case",
@@ -93559,7 +93563,7 @@
   },
   {
     "SourceTerm": "狗銜赦書，諸侯避路",
-    "PreferredTarget": "a dog carries the pardon document, and the lords clear the road",
+    "PreferredTarget": "A dog carries the pardon in its mouth, and the feudal lords make way.",
     "AlternateTargets": [
       "when a dog bears the writ of pardon, the feudal lords stand aside"
     ],
@@ -100233,8 +100237,11 @@
   },
   {
     "SourceTerm": "眼中著屑",
-    "PreferredTarget": "to put grit in the eye",
-    "AlternateTargets": [],
+    "PreferredTarget": "grit in the eye",
+    "AlternateTargets": [
+      "to get grit in one's eye",
+      "like having grit in the eye"
+    ],
     "SearchAliases": [
       "put dust in one’s eye"
     ],
@@ -100260,8 +100267,10 @@
   },
   {
     "SourceTerm": "眼光爍破四天下",
-    "PreferredTarget": "eye-flash breaks open the four worlds",
-    "AlternateTargets": [],
+    "PreferredTarget": "the flash of the eye pierces the four continents",
+    "AlternateTargets": [
+      "the eye’s radiance breaks through the four continents"
+    ],
     "SearchAliases": [
       "the flash of the eye shatters the four continents",
       "eyes blazing through the four quarters of the world",
@@ -101133,7 +101142,7 @@
   },
   {
     "SourceTerm": "知幻即離，不作方便；離幻即覺，亦無漸次",
-    "PreferredTarget": "Recognize illusion and leave it; leaving illusion is awakening without gradual steps",
+    "PreferredTarget": "Recognizing illusion is already leaving it, with no expedient needed. Leaving illusion is awakening, with no stages to pass through.",
     "AlternateTargets": [],
     "SearchAliases": [
       "recognize illusion and leave it; leaving illusion is awakening without gradual steps"
@@ -108895,9 +108904,9 @@
   },
   {
     "SourceTerm": "聖諦第一義",
-    "PreferredTarget": "the holy truth, the first meaning",
+    "PreferredTarget": "the highest meaning of the noble truth",
     "AlternateTargets": [
-      "the supreme meaning of the holy truth"
+      "the ultimate meaning of the holy truth"
     ],
     "SearchAliases": [
       "the emperor's first-meaning question",
@@ -109764,9 +109773,9 @@
   },
   {
     "SourceTerm": "脚下泥深三尺",
-    "PreferredTarget": "mud three feet deep underfoot",
+    "PreferredTarget": "mud three chi deep underfoot",
     "AlternateTargets": [
-      "three feet of mud beneath one’s feet"
+      "three chi of mud underfoot"
     ],
     "SearchAliases": [
       "mud three feet deep underfoot",
@@ -111158,9 +111167,9 @@
   },
   {
     "SourceTerm": "臺山婆子",
-    "PreferredTarget": "the Mount Wutai road-woman",
+    "PreferredTarget": "the old woman of Mount Wutai",
     "AlternateTargets": [
-      "the Mount Tai old woman of the road case"
+      "the old woman on the road to Mount Wutai"
     ],
     "SearchAliases": [
       "Zhaozhou sees through the road-woman",
@@ -112765,7 +112774,7 @@
   },
   {
     "SourceTerm": "若復見月，了知所標，畢竟非月",
-    "PreferredTarget": "If you see the moon, you know what was pointed out; in the end, even that is not the moon.",
+    "PreferredTarget": "Once you see the moon, you know that the pointing finger is not itself the moon.",
     "AlternateTargets": [],
     "SearchAliases": [
       "the moon beyond the pointing finger"
@@ -113479,8 +113488,11 @@
   },
   {
     "SourceTerm": "草鞋錢",
-    "PreferredTarget": "money for worn-out sandals",
-    "AlternateTargets": [],
+    "PreferredTarget": "straw-sandal money",
+    "AlternateTargets": [
+      "the cost of travelling in straw sandals",
+      "travel expenses"
+    ],
     "SearchAliases": [
       "money for worn-out sandals",
       "草鞋錢"
@@ -115194,9 +115206,9 @@
   },
   {
     "SourceTerm": "蒼天蒼天",
-    "PreferredTarget": "blue sky, blue sky",
+    "PreferredTarget": "Heavens! Heavens!",
     "AlternateTargets": [
-      "heaven above, heaven above"
+      "O heavens, O heavens"
     ],
     "SearchAliases": [
       "the doubled cry to heaven",
@@ -116383,7 +116395,7 @@
   },
   {
     "SourceTerm": "衆盲摸象、各説異端",
-    "PreferredTarget": "a crowd of blind people feels an elephant, each declaring a different extreme",
+    "PreferredTarget": "Blind people feel an elephant, each giving a different account.",
     "AlternateTargets": [],
     "SearchAliases": [
       "a crowd of blind people feels an elephant, each declaring a different extreme"
@@ -116586,9 +116598,9 @@
   },
   {
     "SourceTerm": "行解相應",
-    "PreferredTarget": "walking and understanding in accord",
+    "PreferredTarget": "practice and understanding accord",
     "AlternateTargets": [
-      "conduct accordant with insight"
+      "conduct and understanding are in accord"
     ],
     "SearchAliases": [
       "the walking matches the understanding",
@@ -123646,7 +123658,7 @@
   },
   {
     "SourceTerm": "𨁝跳上三十三天",
-    "PreferredTarget": "leaps up to the Thirty-Three Heavens",
+    "PreferredTarget": "leaps up to the Heaven of the Thirty-three",
     "AlternateTargets": [],
     "SearchAliases": [
       "kick-jumps up to the thirty-three heavens",
@@ -129514,7 +129526,7 @@
   },
   {
     "SourceTerm": "金勒馬嘶芳草地",
-    "PreferredTarget": "A bridled horse neighs in the fragrant grass.",
+    "PreferredTarget": "A horse with a golden bridle neighs in the fragrant grass.",
     "AlternateTargets": [],
     "SearchAliases": [
       "bridled horse in fragrant grass"
@@ -134701,7 +134713,7 @@
   },
   {
     "SourceTerm": "雲門放洞山三頓棒",
-    "PreferredTarget": "Yunmen let Dongshan off with three blows",
+    "PreferredTarget": "Yunmen spared Dongshan three rounds of staff blows.",
     "AlternateTargets": [],
     "SearchAliases": [
       "Yunmen let Dongshan off with three blows"
@@ -134922,7 +134934,7 @@
   },
   {
     "SourceTerm": "霜葉紅於二月花",
-    "PreferredTarget": "Frost-red leaves outshine flowers of the second month.",
+    "PreferredTarget": "Frost-touched leaves are redder than the flowers of the second month.",
     "AlternateTargets": [],
     "SearchAliases": [
       "autumn leaves redder than spring flowers"
@@ -138418,10 +138430,9 @@
   },
   {
     "SourceTerm": "香象",
-    "PreferredTarget": "the great elephant that fords the river",
+    "PreferredTarget": "a fragrant elephant",
     "AlternateTargets": [
-      "the fragrant elephant",
-      "the current-cutting elephant"
+      "the great elephant in the river-crossing image"
     ],
     "SearchAliases": [
       "mighty elephant crossing a river",
@@ -138706,9 +138717,9 @@
   },
   {
     "SourceTerm": "驀口",
-    "PreferredTarget": "strike squarely across the mouth",
+    "PreferredTarget": "squarely at the mouth",
     "AlternateTargets": [
-      "strike across the mouth"
+      "right across the mouth"
     ],
     "SearchAliases": [
       "right across the mouth",
@@ -140551,7 +140562,7 @@
   },
   {
     "SourceTerm": "鵓鳩樹頭鳴",
-    "PreferredTarget": "a cuckoo calls in the treetop",
+    "PreferredTarget": "a dove calls in the treetop",
     "AlternateTargets": [],
     "SearchAliases": [
       "a cuckoo calls in the treetop"
@@ -141405,10 +141416,9 @@
   },
   {
     "SourceTerm": "黑漆桶",
-    "PreferredTarget": "a black bucket",
+    "PreferredTarget": "a black lacquer bucket",
     "AlternateTargets": [
-      "a pitch-black bucket",
-      "a black-lacquer bucket"
+      "black lacquered bucket"
     ],
     "SearchAliases": [
       "a black bucket",
