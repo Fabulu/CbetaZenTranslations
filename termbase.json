@@ -3178,7 +3178,7 @@
   },
   {
     "SourceTerm": "一曲兩曲無人會、雨過夜塘秋水深",
-    "PreferredTarget": "one tune, two tunes, no one understands, and after rain the autumn pond runs deep at night",
+    "PreferredTarget": "One tune, then another, and no one understands. After the rain, autumn water lies deep in the pond at night.",
     "AlternateTargets": [],
     "SearchAliases": [
       "one tune, two tunes, no one understands, and after rain the autumn pond runs deep at night"
@@ -6561,10 +6561,10 @@
   },
   {
     "SourceTerm": "三寸",
-    "PreferredTarget": "the three-inch tongue",
+    "PreferredTarget": "the three-cun tongue",
     "AlternateTargets": [
-      "one's tongue",
-      "three inches of tongue"
+      "one’s tongue",
+      "three cun of tongue"
     ],
     "SearchAliases": [
       "three-inch tongue",
@@ -7386,7 +7386,7 @@
   },
   {
     "SourceTerm": "三級浪高魚化龍、癡人猶戽夜塘水",
-    "PreferredTarget": "the fish clears the third wave and becomes a dragon while the fool still bails the night pond",
+    "PreferredTarget": "Three tiers of waves rise high and a fish becomes a dragon. The fool still bails water from the pond at night.",
     "AlternateTargets": [
       "fish becomes dragon at the third wave",
       "fool bails the night pond"
@@ -7397,7 +7397,7 @@
       "dragon gate fish verse"
     ],
     "Status": "preferred",
-    "Note": "The fish clears the third wave and becomes a dragon, while the fool keeps bailing water from the night pond after that transformation. Xuedou Chongxian frames the contrast in verse; Jialing Xingyin, Liao'an Qingyu, and Yuanwu Keqin reuse it when judging labor that has outlasted its occasion.",
+    "Note": "Where three tiers of waves rise high, a fish becomes a dragon, while the fool keeps bailing water from the night pond after that transformation. Xuedou Chongxian frames the contrast in verse; Jialing Xingyin, Liao'an Qingyu, and Yuanwu Keqin reuse it when judging labor that has outlasted its occasion.",
     "CreatedBy": "Codex cohort002 lane C clean full-case author",
     "WrittenUtc": "2026-07-19T00:23:04.699060Z"
   },
@@ -20866,10 +20866,8 @@
   },
   {
     "SourceTerm": "佛性戒珠心地印，霧露雲霞體上衣",
-    "PreferredTarget": "The jewel of Buddha nature is the seal of the heart ground; mist, dew, cloud, and haze are the garment on the body",
-    "AlternateTargets": [
-      "Buddha nature's jewel marks the mind's ground, while cloud and dew become one's robe"
-    ],
+    "PreferredTarget": "Buddha nature, the jewel of the precepts, is the seal of the mind-ground. Mist, dew, clouds, and haze are the garment worn on the body.",
+    "AlternateTargets": [],
     "SearchAliases": [
       "Buddha nature jewel heart ground robe",
       "Yongjia cloud dew garment verse"
@@ -66855,7 +66853,7 @@
   },
   {
     "SourceTerm": "拈一莖草作丈六金身，將丈六金身作一莖草",
-    "PreferredTarget": "make a grass stem into a sixteen-foot Buddha body, then make that body into a grass stem",
+    "PreferredTarget": "Make a blade of grass into a golden Buddha body sixteen chi tall, then turn that golden body into a blade of grass.",
     "AlternateTargets": [
       "turn a blade of grass into a Buddha body and back again"
     ],
@@ -76080,13 +76078,13 @@
   },
   {
     "SourceTerm": "有情之本，依智海以為源；含識之流，總法身而為體",
-    "PreferredTarget": "The root of sentient beings draws on the sea of wisdom; the stream of awareness has the teaching body as its substance",
+    "PreferredTarget": "Sentient beings have the sea of wisdom as their source. All who possess consciousness take the Dharma body as their substance.",
     "AlternateTargets": [],
     "SearchAliases": [
       "the root of sentient beings draws on the sea of wisdom; the stream of awareness has the teaching body as its substance"
     ],
     "Status": "preferred",
-    "Note": "The paired saying traces living beings to a sea of wisdom and conscious life to the Dharma body. Muyun quotes it before comparing awakening to a lotus opening. Guxue asks which actual movement is the body it names. Baiyu raises a whisk and turns the language into a present challenge. Chulin asks how source and body are known, then strikes his staff. Yushan asks the two questions separately and says a merely theoretical answer deserves a blow. The pair is tested in acts, not left as a definition.",
+    "Note": "The paired saying traces living beings to a sea of wisdom and beings endowed with consciousness to the Dharma body. Muyun quotes it before comparing awakening to a lotus opening. Guxue asks which actual movement is the body it names. Baiyu raises a whisk and turns the language into a present challenge. Chulin asks how source and body are known, then strikes his staff. Yushan asks the two questions separately and says a merely theoretical answer deserves a blow. The pair is tested in acts, not left as a definition.",
     "CreatedBy": "r10 fresh construction A2",
     "WrittenUtc": "2026-10-29T18:49:48Z"
   },
@@ -76310,7 +76308,7 @@
   },
   {
     "SourceTerm": "有時拈一莖草作丈六金身，有時將丈六金身作一莖草",
-    "PreferredTarget": "At times make one blade of grass a full-sized golden body; at times make that golden body a blade of grass",
+    "PreferredTarget": "At times make a blade of grass into a golden Buddha body sixteen chi tall. At times turn that golden body into a blade of grass.",
     "AlternateTargets": [
       "A blade of grass becomes a golden Buddha body, and the golden body becomes a blade of grass"
     ],
@@ -76318,7 +76316,7 @@
       "blade of grass golden Buddha body reverse"
     ],
     "Status": "preferred",
-    "Note": "The line says that at one time a blade of grass can be made into a full-sized golden Buddha body, and at another that golden body can be made into a blade of grass. Ying’an places the exchange beside giving life and taking life in a hall talk. Jie’an uses it to describe a monk’s freedom with provisional and real means. Wuchu pairs it with host and guest changing places. Shuzhong puts it after saying that mind appears through things and things through mind. The two directions prevent either grass or image from becoming a fixed rank.",
+    "Note": "The line says that at one time a blade of grass can be made into a golden Buddha body sixteen chi tall, and at another that golden body can be made into a blade of grass. Ying’an places the exchange beside giving life and taking life in a hall talk. Jie’an uses it to describe a monk’s freedom with provisional and real means. Wuchu pairs it with host and guest changing places. Shuzhong puts it after saying that mind appears through things and things through mind. The two directions prevent either grass or image from becoming a fixed rank.",
     "CreatedBy": "r10 fresh construction A2",
     "WrittenUtc": "2026-10-29T01:10:41Z"
   },
@@ -81273,7 +81271,7 @@
   },
   {
     "SourceTerm": "橫按莫邪全正令，太平寰宇斬癡頑",
-    "PreferredTarget": "With the Moye sword held crosswise, the full command cuts through delusion; the whole realm becomes peaceful",
+    "PreferredTarget": "Hold the Moye sword crosswise and carry out the full command. In the peaceful realm, cut through dullness and delusion.",
     "AlternateTargets": [
       "Hold Moye across to execute the full order and clear the realm of deluded resistance"
     ],
@@ -114941,7 +114939,7 @@
   },
   {
     "SourceTerm": "落花三月睡初醒。碧眼黃頭皆作夢",
-    "PreferredTarget": "in the third month the falling blossoms wake from sleep, while blue-eyed and yellow-headed ones are all dreaming",
+    "PreferredTarget": "Flowers fall in the third month, and sleep has just ended. The blue-eyed and yellow-headed ones are all still dreaming.",
     "AlternateTargets": [
       "falling blossoms in the third month wake from sleep; blue-eyed and yellow-headed ones all dream"
     ],
@@ -117860,7 +117858,7 @@
   },
   {
     "SourceTerm": "見與師齊，減師半德；見過於師，方堪傳授",
-    "PreferredTarget": "If your insight only equals your teacher’s, you lose half his virtue; only when it surpasses his are you ready for transmission",
+    "PreferredTarget": "If your insight only equals your teacher's, you diminish your teacher's virtue by half. Only when your insight surpasses your teacher's are you fit to receive the transmission.",
     "AlternateTargets": [],
     "SearchAliases": [
       "if your insight only equals your teacher’s, you lose half his virtue; only when it surpasses his are you ready for transmission"
@@ -121184,10 +121182,8 @@
   },
   {
     "SourceTerm": "諸行無常，是生滅法，生滅滅已，寂滅為樂",
-    "PreferredTarget": "all fashioned things are passing — this is the law of birth and death; when birth and death is stilled, that stillness is joy",
-    "AlternateTargets": [
-      "the fashioned is unlasting, the law of arising and perishing; arising and perishing done with, the still quench is joy"
-    ],
+    "PreferredTarget": "All conditioned formations are impermanent. They arise and cease. When arising and ceasing have ceased, quiescence is bliss.",
+    "AlternateTargets": [],
     "SearchAliases": [
       "the passing-stanza of the final rest",
       "birth and death done with stillness is joy",
@@ -138829,7 +138825,7 @@
   },
   {
     "SourceTerm": "驀路相逢借問由，寸心莫便與他酬",
-    "PreferredTarget": "When you meet on a sudden path and ask why, do not answer him from the heart at once.",
+    "PreferredTarget": "When someone meets you unexpectedly on the road and asks why, do not rush to answer from your heart.",
     "AlternateTargets": [
       "When you meet on a sudden path and ask why, do not answer him from the heart at once."
     ],
