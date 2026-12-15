@@ -10465,7 +10465,7 @@
   },
   {
     "SourceTerm": "不是標形虗事持，如來寶杖親蹤跡",
-    "PreferredTarget": "These are not empty insignia to be carried for show; they are traces of the Tathagata’s staff.",
+    "PreferredTarget": "These are not empty insignia carried for show. They are the very traces of the Tathagata's jeweled staff.",
     "AlternateTargets": [
       "Not outward tokens carried in vain: the Tathagata’s staff leaves a real trace."
     ],
@@ -11915,13 +11915,13 @@
   },
   {
     "SourceTerm": "不識廬山真面目，只緣身在此山中",
-    "PreferredTarget": "One cannot recognize Mount Lu true face while inside the mountain.",
+    "PreferredTarget": "I cannot see Mount Lu's true face, simply because I am on the mountain.",
     "AlternateTargets": [],
     "SearchAliases": [
       "One cannot recognize Mount Lu true face while inside the mountain."
     ],
     "Status": "preferred",
-    "Note": "Su Shi Mount Lu couplet is recited as a monks answer, reused in a sermon on self and world, and given as a direct answer about the dharma body; a lay Zen biography preserves its poetic origin.",
+    "Note": "Su Shi's Mount Lu couplet is recited as a monk's answer, reused in a sermon on self and world, and given as a direct answer about the dharma body; a lay Zen biography preserves its poetic origin.",
     "CreatedBy": "Sol third-queue source-first author",
     "WrittenUtc": "2026-11-01T00:00:00Z"
   },
@@ -15254,7 +15254,7 @@
   },
   {
     "SourceTerm": "乾坤之內，宇宙之間，中有一寶，祕在形山",
-    "PreferredTarget": "within the compass of heaven and earth, one treasure hidden in the shape-mountain",
+    "PreferredTarget": "Within heaven and earth, between the bounds of the cosmos, there is one treasure hidden in the mountain of form.",
     "AlternateTargets": [],
     "SearchAliases": [
       "inside the reaches of the cosmos a jewel lies hidden in the body-mountain",
@@ -20557,7 +20557,7 @@
       "service discourse"
     ],
     "Status": "preferred",
-    "Note": "The three witnesses establish the service and genre use through editorial explanation and contents lists. The lists have no personal speaker. Their wording is retained without turning every heading into a new ceremonial event or a named master's direct utterance.",
+    "Note": "Formal services include funeral observances and the rites Dahui describes for a lay patron. Contents lists also use the term as a genre heading.",
     "CreatedBy": "author_from_packet",
     "WrittenUtc": "2026-07-20T00:14:06.021006+00:00"
   },
@@ -27945,7 +27945,7 @@
   },
   {
     "SourceTerm": "具足凡夫法，凡夫不知；具足聖人法，聖人不會",
-    "PreferredTarget": "Fully present as an ordinary person, yet unaware; fully present as a sage, yet not conceiving it",
+    "PreferredTarget": "Ordinary people fully possess the dharmas of ordinary people, yet do not know it. Sages fully possess the dharmas of sages, yet do not comprehend it.",
     "AlternateTargets": [],
     "SearchAliases": [
       "fully present as an ordinary person, yet unaware; fully present as a sage, yet not conceiving it"
@@ -33418,7 +33418,7 @@
   },
   {
     "SourceTerm": "去是住時因，住是去時果，去住與果因，無可無不可",
-    "PreferredTarget": "Going is the cause of staying; staying is the result of going. In going and staying, cause and result, there is nothing that cannot be.",
+    "PreferredTarget": "Leaving is the cause of staying, and staying is the result of leaving. In leaving and staying, in cause and result, nothing is either acceptable or unacceptable.",
     "AlternateTargets": [],
     "SearchAliases": [
       "going and staying as cause and result"
@@ -53886,10 +53886,10 @@
   },
   {
     "SourceTerm": "寶鏡三昧",
-    "PreferredTarget": "the transmitted Precious Mirror complete command",
+    "PreferredTarget": "the transmitted Precious Mirror Samādhi",
     "AlternateTargets": [
       "the Precious Mirror guiding matter",
-      "the complete command transmitted to Caoshan"
+      "the samādhi transmitted to Caoshan"
     ],
     "SearchAliases": [
       "Complete Command of the Precious Mirror",
@@ -53898,7 +53898,7 @@
       "precious mirror song"
     ],
     "Status": "preferred",
-    "Note": "The complete command or guiding matter said to pass through Yunyan and Dongshan to Caoshan. This inheritance use does not settle who composed the separately titled verse or text.",
+    "Note": "The samādhi or guiding teaching said to pass through Yunyan and Dongshan to Caoshan. This inheritance use does not settle who composed the separately titled verse or text.",
     "CreatedBy": "Codex fresh-build lane C",
     "WrittenUtc": "2026-07-16T12:23:20.487102+00:00"
   },
@@ -65763,7 +65763,7 @@
   },
   {
     "SourceTerm": "打麵還他州土麥，唱歌須是帝鄉人",
-    "PreferredTarget": "For noodles, use wheat from the right land; to sing the song, be a native of its home.",
+    "PreferredTarget": "For the noodles, it takes wheat from that region. To sing the song, it takes someone from the imperial capital.",
     "AlternateTargets": [],
     "SearchAliases": [
       "For noodles, use wheat from the right land"
@@ -88788,7 +88788,7 @@
   },
   {
     "SourceTerm": "滿地落花春已過，綠陰空鎖舊莓苔",
-    "PreferredTarget": "Fallen flowers cover the ground after spring has passed; green shade locks the old moss in an empty place.",
+    "PreferredTarget": "Fallen blossoms cover the ground. Spring is past, and green shade closes in vain over old moss.",
     "AlternateTargets": [],
     "SearchAliases": [
       "fallen flowers and old moss"
@@ -91557,15 +91557,15 @@
   },
   {
     "SourceTerm": "無量劫來元解脫，何須更問知不知",
-    "PreferredTarget": "Free from the beginning of countless ages—why ask again whether they know it?",
+    "PreferredTarget": "They have been free all along, for countless ages. Why ask again whether they know it?",
     "AlternateTargets": [
-      "Long free from the outset, why keep asking if the three know?"
+      "Free all along for countless ages, why keep asking whether the three know it?"
     ],
     "SearchAliases": [
       "beginningless ages already free why ask know"
     ],
     "Status": "preferred",
-    "Note": "Shending answers Dongshan’s poem about greed, anger, and delusion with a contrary line: they have been free from the beginning of countless ages, so why keep asking whether they know it? Tian’an threatens to reject the easy opposition. Pofeng gives a new verse beyond both positions, Yuan’an distinguishes gradual and sudden readings, and Hengchuan says neither old master has finished the matter. The line is a countervoice in a debate about handling the three afflictions, not permission to indulge them.",
+    "Note": "Shending answers Dongshan’s poem about greed, anger, and delusion with a contrary line: they have been free all along through countless ages, so why keep asking whether they know it? Tian’an threatens to reject the easy opposition. Pofeng gives a new verse beyond both positions, Yuan’an distinguishes gradual and sudden readings, and Hengchuan says neither old master has finished the matter. The line is a countervoice in a debate about handling the three afflictions, not permission to indulge them.",
     "CreatedBy": "r10 fresh construction A2",
     "WrittenUtc": "2026-10-29T01:23:00Z"
   },
@@ -103172,7 +103172,7 @@
   },
   {
     "SourceTerm": "禮非玉帛而不表。樂非鐘鼓而不傳",
-    "PreferredTarget": "ritual is displayed through jade and silk, and music is transmitted through bells and drums",
+    "PreferredTarget": "Without jade and silk, ritual cannot be expressed. Without bells and drums, music cannot be transmitted.",
     "AlternateTargets": [],
     "SearchAliases": [
       "ritual needs jade and silk",
@@ -103345,7 +103345,7 @@
   },
   {
     "SourceTerm": "萬古碧潭空界月，再三撈漉始應知",
-    "PreferredTarget": "An age-old moon in the blue pool's empty sky; only repeated dredging begins to reveal it",
+    "PreferredTarget": "The moon of the empty sky has always shone in the blue pool. Only by dredging again and again does one begin to know it.",
     "AlternateTargets": [],
     "SearchAliases": [
       "an age-old moon in the blue pool's empty sky; only repeated dredging begins to reveal it"
@@ -104303,13 +104303,13 @@
   },
   {
     "SourceTerm": "種草",
-    "PreferredTarget": "a seedling",
+    "PreferredTarget": "lineage stock",
     "AlternateTargets": [],
     "SearchAliases": [
       "a seedling"
     ],
     "Status": "preferred",
-    "Note": "5 distinct work IDs selected after removing a literal plant witness.",
+    "Note": "Used metaphorically of people as successors or offspring of a Chan lineage.",
     "CreatedBy": "Codex f004 lane B complete-case author",
     "WrittenUtc": "2026-07-15T10:38:49.311314+00:00"
   },
@@ -135306,10 +135306,8 @@
   },
   {
     "SourceTerm": "青原白家酒三盞、喫了猶道未沾唇",
-    "PreferredTarget": "three cups of the Qingyuan household's white wine, yet after drinking them he says his lips are still dry",
-    "AlternateTargets": [
-      "three cups of Qingyuan white wine, yet he claims not to have wet his lips"
-    ],
+    "PreferredTarget": "He drank three cups of the Bai family's wine in Qingyuan, yet still says it never touched his lips.",
+    "AlternateTargets": [],
     "SearchAliases": [
       "Qingyuan household white wine",
       "three cups lips still dry"
@@ -140708,10 +140706,8 @@
   },
   {
     "SourceTerm": "鶴有九皋難翥翼，馬無千里漫追風",
-    "PreferredTarget": "Even with nine marshes the crane cannot spread its wings; without a thousand miles the horse chases the wind in vain.",
-    "AlternateTargets": [
-      "Even with nine marshes the crane cannot spread its wings, without a thousand miles the horse chases the wind in vain."
-    ],
+    "PreferredTarget": "Though the crane has its deep marsh, it can barely take wing. The horse can run no thousand miles and chases the wind in vain.",
+    "AlternateTargets": [],
     "SearchAliases": [
       "crane cannot spread wings, horse chases wind in vain"
     ],
